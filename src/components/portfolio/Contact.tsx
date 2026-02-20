@@ -1,0 +1,118 @@
+import { useState } from "react";
+import { Mail, MapPin, Send } from "lucide-react";
+
+export default function Contact() {
+  const [form, setForm] = useState({ name: "", email: "", message: "" });
+  const [sent, setSent] = useState(false);
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    // Placeholder submission
+    setSent(true);
+    setTimeout(() => setSent(false), 3000);
+    setForm({ name: "", email: "", message: "" });
+  };
+
+  return (
+    <section id="contact" className="py-28 px-6 bg-muted/30">
+      <div className="max-w-5xl mx-auto">
+        <div className="mb-14 text-center">
+          <p className="text-primary text-xs font-medium tracking-[0.2em] uppercase mb-4">
+            Contact
+          </p>
+          <h2 className="font-display text-4xl md:text-5xl mb-4">
+            Let's build something{" "}
+            <span className="italic text-gradient-amber">together.</span>
+          </h2>
+          <p className="text-muted-foreground max-w-md mx-auto">
+            Have a project in mind or just want to chat? I'd love to hear from you.
+          </p>
+        </div>
+
+        <div className="grid md:grid-cols-5 gap-10">
+          {/* Info */}
+          <div className="md:col-span-2 flex flex-col gap-6 justify-center">
+            <div className="flex items-start gap-4">
+              <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
+                <Mail size={16} className="text-primary" />
+              </div>
+              <div>
+                <p className="text-xs text-muted-foreground uppercase tracking-widest mb-1">Email</p>
+                <p className="text-sm">hello@alexmorgan.dev</p>
+              </div>
+            </div>
+            <div className="flex items-start gap-4">
+              <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
+                <MapPin size={16} className="text-primary" />
+              </div>
+              <div>
+                <p className="text-xs text-muted-foreground uppercase tracking-widest mb-1">Location</p>
+                <p className="text-sm">San Francisco, CA</p>
+                <p className="text-xs text-muted-foreground">Open to remote</p>
+              </div>
+            </div>
+          </div>
+
+          {/* Form */}
+          <form
+            onSubmit={handleSubmit}
+            className="md:col-span-3 card-surface rounded-xl border border-border p-7 space-y-4"
+          >
+            <div className="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label className="block text-xs text-muted-foreground mb-2 tracking-wide">
+                  Name
+                </label>
+                <input
+                  type="text"
+                  required
+                  value={form.name}
+                  onChange={(e) => setForm({ ...form, name: e.target.value })}
+                  placeholder="Your name"
+                  className="w-full px-4 py-2.5 rounded-md bg-secondary border border-border text-foreground text-sm placeholder:text-muted-foreground/50 focus:outline-none focus:border-primary/50 transition-colors"
+                />
+              </div>
+              <div>
+                <label className="block text-xs text-muted-foreground mb-2 tracking-wide">
+                  Email
+                </label>
+                <input
+                  type="email"
+                  required
+                  value={form.email}
+                  onChange={(e) => setForm({ ...form, email: e.target.value })}
+                  placeholder="your@email.com"
+                  className="w-full px-4 py-2.5 rounded-md bg-secondary border border-border text-foreground text-sm placeholder:text-muted-foreground/50 focus:outline-none focus:border-primary/50 transition-colors"
+                />
+              </div>
+            </div>
+            <div>
+              <label className="block text-xs text-muted-foreground mb-2 tracking-wide">
+                Message
+              </label>
+              <textarea
+                required
+                rows={5}
+                value={form.message}
+                onChange={(e) => setForm({ ...form, message: e.target.value })}
+                placeholder="Tell me about your project..."
+                className="w-full px-4 py-2.5 rounded-md bg-secondary border border-border text-foreground text-sm placeholder:text-muted-foreground/50 focus:outline-none focus:border-primary/50 transition-colors resize-none"
+              />
+            </div>
+            <button
+              type="submit"
+              className="w-full flex items-center justify-center gap-2 py-3 rounded-md bg-primary text-primary-foreground font-medium hover:opacity-90 active:scale-[0.98] transition-all glow-amber"
+            >
+              {sent ? "Message Sent! ✓" : (
+                <>
+                  <Send size={15} />
+                  Send Message
+                </>
+              )}
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  );
+}
