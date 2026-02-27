@@ -1,0 +1,184 @@
+import { ArrowLeft } from "lucide-react";
+import { Link } from "react-router-dom";
+import { useEffect } from "react";
+
+interface CaseStudySection {
+  type: "text" | "image" | "heading" | "subheading" | "caption" | "stats";
+  content?: string;
+  src?: string;
+  alt?: string;
+  items?: { value: string; label: string }[];
+}
+
+interface CaseStudyLayoutProps {
+  title: string;
+  subtitle: string;
+  heroImage: string;
+  role: string;
+  team?: string;
+  platform?: string;
+  timeline?: string;
+  impact?: string;
+  sections: CaseStudySection[];
+}
+
+export default function CaseStudyLayout({
+  title,
+  subtitle,
+  heroImage,
+  role,
+  team,
+  platform,
+  timeline,
+  impact,
+  sections,
+}: CaseStudyLayoutProps) {
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
+  return (
+    <div className="min-h-screen bg-background text-foreground">
+      {/* Nav */}
+      <header className="fixed top-0 left-0 right-0 z-50 bg-background/90 backdrop-blur-md border-b border-border">
+        <nav className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+          <Link
+            to="/"
+            className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors"
+          >
+            <ArrowLeft size={16} />
+            Back to Portfolio
+          </Link>
+          <Link to="/" className="font-display text-xl tracking-tight text-foreground">
+            Sholom Sandalow
+          </Link>
+        </nav>
+      </header>
+
+      {/* Hero */}
+      <section className="pt-16">
+        <div className="w-full bg-secondary">
+          <img
+            src={heroImage}
+            alt={title}
+            className="w-full max-h-[600px] object-contain mx-auto"
+          />
+        </div>
+      </section>
+
+      {/* Content */}
+      <article className="max-w-4xl mx-auto px-6 py-16">
+        <h1 className="font-display text-4xl md:text-5xl lg:text-6xl leading-tight mb-4">
+          {title}
+        </h1>
+        <p className="text-xl text-muted-foreground leading-relaxed mb-10">
+          {subtitle}
+        </p>
+
+        {/* Meta */}
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 py-8 border-y border-border mb-12">
+          <div>
+            <p className="text-xs text-muted-foreground uppercase tracking-widest mb-1">Role</p>
+            <p className="text-sm font-medium text-foreground">{role}</p>
+          </div>
+          {team && (
+            <div>
+              <p className="text-xs text-muted-foreground uppercase tracking-widest mb-1">Team</p>
+              <p className="text-sm font-medium text-foreground">{team}</p>
+            </div>
+          )}
+          {platform && (
+            <div>
+              <p className="text-xs text-muted-foreground uppercase tracking-widest mb-1">Platform</p>
+              <p className="text-sm font-medium text-foreground">{platform}</p>
+            </div>
+          )}
+          {timeline && (
+            <div>
+              <p className="text-xs text-muted-foreground uppercase tracking-widest mb-1">Timeline</p>
+              <p className="text-sm font-medium text-foreground">{timeline}</p>
+            </div>
+          )}
+          {impact && (
+            <div className="col-span-2 md:col-span-4">
+              <p className="text-xs text-muted-foreground uppercase tracking-widest mb-1">Impact</p>
+              <p className="text-sm font-medium text-primary">{impact}</p>
+            </div>
+          )}
+        </div>
+
+        {/* Sections */}
+        <div className="space-y-8">
+          {sections.map((section, i) => {
+            switch (section.type) {
+              case "heading":
+                return (
+                  <h2 key={i} className="font-display text-3xl md:text-4xl mt-12 mb-2 text-primary">
+                    {section.content}
+                  </h2>
+                );
+              case "subheading":
+                return (
+                  <h3 key={i} className="font-display text-2xl mt-8 mb-2 text-foreground">
+                    {section.content}
+                  </h3>
+                );
+              case "text":
+                return (
+                  <p key={i} className="text-muted-foreground leading-relaxed text-base">
+                    {section.content}
+                  </p>
+                );
+              case "image":
+                return (
+                  <figure key={i} className="my-10">
+                    <img
+                      src={section.src}
+                      alt={section.alt || ""}
+                      className="w-full rounded-lg border border-border"
+                      loading="lazy"
+                    />
+                    {section.alt && (
+                      <figcaption className="text-xs text-muted-foreground mt-3 text-center italic">
+                        {section.alt}
+                      </figcaption>
+                    )}
+                  </figure>
+                );
+              case "caption":
+                return (
+                  <p key={i} className="text-sm text-muted-foreground italic">
+                    {section.content}
+                  </p>
+                );
+              case "stats":
+                return (
+                  <div key={i} className="grid grid-cols-2 md:grid-cols-3 gap-6 py-8 my-4 bg-muted/30 rounded-xl px-6">
+                    {section.items?.map((item, j) => (
+                      <div key={j}>
+                        <p className="font-display text-3xl text-primary">{item.value}</p>
+                        <p className="text-sm text-muted-foreground mt-1">{item.label}</p>
+                      </div>
+                    ))}
+                  </div>
+                );
+              default:
+                return null;
+            }
+          })}
+        </div>
+
+        {/* Back link */}
+        <div className="mt-20 pt-10 border-t border-border">
+          <Link
+            to="/"
+            className="inline-flex items-center gap-2 text-sm text-primary hover:text-foreground transition-colors font-medium"
+          >
+            <ArrowLeft size={16} />
+            Back to all case studies
+          </Link>
+        </div>
+      </article>
+    </div>
+  );
+}
