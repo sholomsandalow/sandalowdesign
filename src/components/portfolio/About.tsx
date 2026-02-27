@@ -3,7 +3,6 @@ import { useEffect, useRef, useState } from "react";
 function useInView(threshold = 0.15) {
   const ref = useRef<HTMLDivElement>(null);
   const [inView, setInView] = useState(false);
-
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
@@ -14,7 +13,6 @@ function useInView(threshold = 0.15) {
     obs.observe(el);
     return () => obs.disconnect();
   }, [threshold]);
-
   return { ref, inView };
 }
 
@@ -22,7 +20,7 @@ export default function About() {
   const { ref, inView } = useInView();
 
   return (
-    <section id="about" className="py-28 px-6">
+    <section id="about" className="py-28 px-6 bg-muted/30">
       <div className="max-w-6xl mx-auto">
         <div
           ref={ref}
@@ -36,27 +34,28 @@ export default function About() {
               About Me
             </p>
             <h2 className="font-display text-4xl md:text-5xl mb-6 leading-tight">
-              Building the web,{" "}
-              <span className="italic text-gradient-amber">one layer at a time.</span>
+              Design leader building{" "}
+              <span className="italic text-gradient-accent">human-centered experiences.</span>
             </h2>
             <div className="space-y-4 text-muted-foreground leading-relaxed">
               <p>
-                I'm a full-stack developer with 5+ years of experience building
-                scalable web applications that people love to use. I care deeply
-                about performance, accessibility, and elegant code.
+                I'm a design leader with two decades of experience across diverse industries — 
+                from healthcare and retail to fintech and consumer products. I'm known for building 
+                Agile UX teams, elevating design operations, and delivering high-impact digital 
+                experiences at enterprise scale.
               </p>
               <p>
-                When I'm not shipping code, I'm likely hiking, reading design
-                books, or experimenting with generative art. I believe great
-                software starts with empathy for the user.
+                Currently at Walgreens, I lead UX across customer-facing and internal platforms, 
+                including Same-Day Pickup & Delivery ($120M+ annual revenue) and AI-driven 
+                inventory management ($42M cost savings).
               </p>
             </div>
 
             <div className="mt-8 flex flex-wrap gap-8">
               {[
-                { value: "50+", label: "Projects Shipped" },
-                { value: "5+", label: "Years Experience" },
-                { value: "20+", label: "Happy Clients" },
+                { value: "20+", label: "Years Experience" },
+                { value: "$120M+", label: "Revenue Impact" },
+                { value: "$42M", label: "Cost Savings" },
               ].map(({ value, label }) => (
                 <div key={label}>
                   <p className="font-display text-4xl text-primary">{value}</p>
@@ -66,28 +65,39 @@ export default function About() {
             </div>
           </div>
 
-          {/* Visual side */}
+          {/* Visual side - competencies */}
           <div className="relative">
-            <div className="aspect-square max-w-sm mx-auto relative">
-              {/* Decorative frame */}
-              <div className="absolute -inset-3 rounded-2xl border border-primary/20" />
-              <div className="absolute -inset-6 rounded-3xl border border-border/30" />
-
-              {/* Avatar placeholder */}
-              <div className="w-full h-full rounded-xl card-surface border border-border flex flex-col items-center justify-center gap-4">
-                <div className="w-24 h-24 rounded-full bg-primary/15 flex items-center justify-center">
-                  <span className="font-display text-4xl text-gradient-amber">AM</span>
-                </div>
-                <p className="text-sm text-muted-foreground text-center px-6">
-                  Add your photo here ✦
-                </p>
+            <div className="card-surface rounded-xl border border-border p-8">
+              <h3 className="font-display text-2xl mb-6 text-foreground">Core Competencies</h3>
+              <div className="flex flex-wrap gap-2.5">
+                {[
+                  "Design Leadership",
+                  "Design Systems",
+                  "User Research",
+                  "UX Strategy",
+                  "Product Discovery",
+                  "Cross-Functional Collaboration",
+                  "Prototyping & Testing",
+                  "Information Architecture",
+                  "Agile / Lean UX",
+                  "Design Mentoring",
+                  "Creative Direction",
+                  "Digital Strategy",
+                ].map((skill) => (
+                  <span
+                    key={skill}
+                    className="px-3.5 py-2 rounded-lg bg-secondary text-sm text-foreground border border-border hover:border-primary/30 transition-colors"
+                  >
+                    {skill}
+                  </span>
+                ))}
               </div>
+            </div>
 
-              {/* Floating badge */}
-              <div className="absolute -bottom-5 -right-5 bg-card border border-border rounded-xl px-4 py-3 shadow-lg">
-                <p className="text-xs text-muted-foreground">Available for</p>
-                <p className="text-sm font-medium text-primary">Freelance work</p>
-              </div>
+            {/* Floating badge */}
+            <div className="absolute -bottom-5 -right-5 bg-card border border-border rounded-xl px-4 py-3 shadow-lg">
+              <p className="text-xs text-muted-foreground">Currently at</p>
+              <p className="text-sm font-medium text-primary">Walgreens</p>
             </div>
           </div>
         </div>
