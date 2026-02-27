@@ -16,69 +16,129 @@ function useInView(threshold = 0.1) {
   return { ref, inView };
 }
 
-const skillGroups = [
+const experience = [
   {
-    category: "Frontend",
-    skills: ["React", "TypeScript", "Next.js", "Tailwind CSS", "Framer Motion", "GraphQL"],
+    role: "Manager, User Experience",
+    company: "Walgreens",
+    period: "2018 – Present",
+    highlights: [
+      "Recruited, hired and mentored UX teams across customer-facing and internal platforms",
+      "Owned UI/UX for Same-Day Pickup & Delivery ($120M+ annual revenue)",
+      "Led UI/UX for AI-driven mobile inventory and order fulfillment apps ($42M cost savings)",
+      "Scaled Walgreens' design system across multiple platforms",
+    ],
   },
   {
-    category: "Backend",
-    skills: ["Node.js", "Python", "FastAPI", "PostgreSQL", "Redis", "REST APIs"],
+    role: "Principal & Senior UX Designer",
+    company: "Walgreens",
+    period: "2010 – 2017",
+    highlights: [
+      "Redesigned Walgreens.com taxonomy, improving product discoverability",
+      "Created e-commerce experiences generating $100M+ annually",
+      "Designed iteratively within Agile and Lean environments",
+    ],
   },
   {
-    category: "Infrastructure",
-    skills: ["AWS", "Docker", "CI/CD", "Vercel", "Supabase", "Linux"],
+    role: "Manager, Information Architecture",
+    company: "Sapient / Target.com",
+    period: "2010",
+    highlights: [
+      "Designed navigation, search, and store-finder systems for Target.com relaunch",
+      "Led workshops, created journey maps, user flows, and wireframes",
+    ],
   },
   {
-    category: "Design",
-    skills: ["Figma", "UX Research", "Design Systems", "Prototyping", "Accessibility"],
+    role: "Senior UI Designer",
+    company: "Pathfinder Development",
+    period: "2004 – 2009",
+    highlights: [
+      "Designed UX across healthcare, finance, education, media, and energy",
+      "Built interfaces for surgical tools, educational portals, and enterprise platforms",
+    ],
   },
+];
+
+const tools = [
+  "Figma", "Sketch", "Axure", "Adobe CS", "HTML/CSS/JS", "GitHub",
+  "Jira", "ADO", "Analytics", "Gen AI",
 ];
 
 export default function Skills() {
   const { ref, inView } = useInView();
 
   return (
-    <section id="skills" className="py-28 px-6">
+    <section id="experience" className="py-28 px-6">
       <div className="max-w-6xl mx-auto">
         <div className="mb-14">
           <p className="text-primary text-xs font-medium tracking-[0.2em] uppercase mb-4">
-            Expertise
+            Career
           </p>
           <h2 className="font-display text-4xl md:text-5xl">
-            Tools of the{" "}
-            <span className="italic text-gradient-amber">trade.</span>
+            Experience &{" "}
+            <span className="italic text-gradient-accent">Tools.</span>
           </h2>
         </div>
 
-        <div
-          ref={ref}
-          className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5"
-        >
-          {skillGroups.map((group, i) => (
-            <div
-              key={group.category}
-              className={`card-surface rounded-xl border border-border p-6 transition-all duration-500 ${
-                inView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
-              }`}
-              style={{ transitionDelay: inView ? `${i * 100}ms` : "0ms" }}
-            >
+        <div ref={ref} className="grid lg:grid-cols-3 gap-10">
+          {/* Timeline */}
+          <div className="lg:col-span-2 space-y-0">
+            {experience.map((exp, i) => (
+              <div
+                key={i}
+                className={`relative pl-8 pb-10 border-l border-border last:pb-0 transition-all duration-500 ${
+                  inView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+                }`}
+                style={{ transitionDelay: inView ? `${i * 120}ms` : "0ms" }}
+              >
+                {/* Dot */}
+                <div className="absolute -left-[5px] top-1.5 w-2.5 h-2.5 rounded-full bg-primary" />
+
+                <div className="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-3 mb-2">
+                  <h3 className="font-display text-xl text-foreground">{exp.role}</h3>
+                  <span className="text-primary text-sm font-medium">— {exp.company}</span>
+                </div>
+                <p className="text-xs text-muted-foreground tracking-wider uppercase mb-3">{exp.period}</p>
+                <ul className="space-y-1.5">
+                  {exp.highlights.map((h, j) => (
+                    <li key={j} className="flex items-start gap-2 text-sm text-muted-foreground">
+                      <span className="w-1 h-1 rounded-full bg-primary flex-shrink-0 mt-2" />
+                      {h}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+
+          {/* Tools */}
+          <div
+            className={`transition-all duration-500 ${
+              inView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+            }`}
+            style={{ transitionDelay: inView ? "400ms" : "0ms" }}
+          >
+            <div className="card-surface rounded-xl border border-border p-6 sticky top-24">
               <h3 className="font-display text-lg mb-4 text-primary">
-                {group.category}
+                Design & Technology
               </h3>
-              <ul className="space-y-2.5">
-                {group.skills.map((skill) => (
-                  <li
-                    key={skill}
-                    className="flex items-center gap-2.5 text-sm text-muted-foreground"
+              <div className="flex flex-wrap gap-2">
+                {tools.map((tool) => (
+                  <span
+                    key={tool}
+                    className="text-xs px-3 py-1.5 rounded-lg bg-secondary text-foreground border border-border"
                   >
-                    <span className="w-1 h-1 rounded-full bg-primary flex-shrink-0" />
-                    {skill}
-                  </li>
+                    {tool}
+                  </span>
                 ))}
-              </ul>
+              </div>
+
+              <div className="mt-6 pt-6 border-t border-border">
+                <h4 className="font-display text-lg mb-3 text-primary">Education</h4>
+                <p className="text-sm text-foreground">Stony Brook University</p>
+                <p className="text-xs text-muted-foreground">B.A. Economics</p>
+              </div>
             </div>
-          ))}
+          </div>
         </div>
       </div>
     </section>
