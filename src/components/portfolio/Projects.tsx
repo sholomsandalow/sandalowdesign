@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { ExternalLink } from "lucide-react";
+import { Link } from "react-router-dom";
 import caseCheckout from "@/assets/case-checkout.png";
 import caseShopping from "@/assets/case-shopping.png";
 
@@ -25,7 +26,7 @@ const projects = [
     description:
       "Optimizing the checkout experience on Walgreens.com to increase conversion rates and reduce cart abandonment.",
     tags: ["E-Commerce", "Conversion", "Mobile"],
-    href: "https://sandalow.com/streamlined-checkout",
+    href: "/case-study/streamlined-checkout",
     image: caseCheckout,
     featured: true,
   },
@@ -34,7 +35,7 @@ const projects = [
     description:
       "Enhancing critical and underperforming pages to maximize clarity, efficiency, and conversion throughout the shopping flow.",
     tags: ["UX Strategy", "Redesign", "Analytics"],
-    href: "https://sandalow.com/shopping-experience-modernization",
+    href: "/case-study/shopping-modernization",
     image: caseShopping,
   },
   {
@@ -42,28 +43,28 @@ const projects = [
     description:
       "AI-driven forecasting workflow that transformed photo inventory management, reducing photo downtime by 70%.",
     tags: ["AI/ML", "Mobile", "Inventory"],
-    href: "https://sandalow.com/ai-powered-photo-supply-forecasting",
+    href: "/case-study/photo-forecasting",
   },
   {
     title: "Catalog Enrichment Platform",
     description:
       "Empowering Walgreens vendors to deliver rich, detailed product descriptions, enhancing customer experience and driving growth.",
     tags: ["Enterprise", "B2B", "Platform"],
-    href: "https://sandalow.com/merchandising-planning-portal",
+    href: "/case-study/catalog-enrichment",
   },
   {
     title: "Haemonetics Blood Donation Software",
     description:
       "Transforming meticulous data entry into a seamless, patient-focused experience, boosting efficiency for staff and donors.",
     tags: ["Healthcare", "Mobile", "UX Research"],
-    href: "https://sandalow.com/idm",
+    href: "/case-study/haemonetics",
   },
   {
     title: "Spyder by Datacolor",
     description:
       "Transforming Spyder from a professional tool to an intuitive experience for all photographers.",
     tags: ["Consumer", "Desktop", "Redesign"],
-    href: "https://sandalow.com/spyder3-by-datacolor",
+    href: "/case-study/spyder-datacolor",
   },
 ];
 
@@ -88,12 +89,10 @@ export default function Projects() {
 
         <div ref={ref} className="space-y-5">
           {/* Featured project - full width */}
-          {projects.filter(p => p.featured).map((project, i) => (
-            <a
+          {projects.filter(p => p.featured).map((project) => (
+            <Link
               key={project.title}
-              href={project.href}
-              target="_blank"
-              rel="noopener noreferrer"
+              to={project.href}
               className={`group block card-surface rounded-xl border border-border overflow-hidden hover:border-primary/30 transition-all duration-500 hover:-translate-y-1 ${
                 inView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
               }`}
@@ -131,17 +130,15 @@ export default function Projects() {
                   </span>
                 </div>
               </div>
-            </a>
+            </Link>
           ))}
 
           {/* Grid of remaining projects */}
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
             {projects.filter(p => !p.featured).map((project, i) => (
-              <a
+              <Link
                 key={project.title}
-                href={project.href}
-                target="_blank"
-                rel="noopener noreferrer"
+                to={project.href}
                 className={`group card-surface rounded-xl border border-border overflow-hidden hover:border-primary/30 transition-all duration-500 hover:-translate-y-1 ${
                   inView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
                 }`}
@@ -179,7 +176,7 @@ export default function Projects() {
                     View Case Study
                   </span>
                 </div>
-              </a>
+              </Link>
             ))}
           </div>
         </div>
