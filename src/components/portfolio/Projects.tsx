@@ -92,7 +92,7 @@ export default function Projects() {
             <Link
               key={project.title}
               to={project.href}
-              className={`group card-surface rounded-xl border border-border overflow-hidden hover:border-primary/30 transition-all duration-500 hover:-translate-y-1 ${
+              className={`group rounded-xl border border-border overflow-hidden hover:border-primary/30 transition-all duration-500 hover:-translate-y-1 ${
                 inView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
               }`}
               style={{
