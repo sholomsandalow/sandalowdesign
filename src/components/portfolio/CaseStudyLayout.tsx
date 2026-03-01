@@ -57,7 +57,7 @@ export default function CaseStudyLayout({
 
       {/* Hero */}
       <section className="pt-16">
-        <div className="w-full bg-secondary">
+        <div className="w-full">
           <img
             src={heroImage}
             alt={title}
