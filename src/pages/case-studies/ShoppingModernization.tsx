@@ -17,7 +17,20 @@ export default function ShoppingModernization() {
         },
         {
           type: "text",
-          content: "Critical pages in the shopping flow — particularly Search Results and Product Details — were underperforming. Our customers struggled to find products, compare prices, and add to cart. Mobile, on-the-go customers found the experience especially difficult. This directly suppressed conversion rates, basket sizes, and average order values below industry standards.",
+          content: "Critical pages in the shopping flow — particularly Search Results and Product Details — were underperforming. Our customers struggled to find products, compare prices, and add to cart. Mobile, on-the-go customers found the experience especially difficult. This directly suppressed conversion rates, basket sizes, and average order values below industry standards, and reflected poorly on our brand.",
+        },
+        {
+          type: "image",
+          src: "/images/shopping-challenge.png",
+          alt: "Shopping experience challenge overview",
+        },
+        {
+          type: "heading",
+          content: "Goals and Success Metrics",
+        },
+        {
+          type: "text",
+          content: "Our mission was to improve the daily lives of our customers through a more intuitive interface. Key objectives included improved product search and comparison across app and web platforms, enhanced pricing clarity and mobile usability to simplify the shopping journey, and boosted conversion rates, basket size, and repeat purchases.",
         },
         {
           type: "heading",
@@ -50,7 +63,7 @@ export default function ShoppingModernization() {
         },
         {
           type: "text",
-          content: "We hypothesized that underperformance—especially on mobile—stemmed from excessive scrolling, redundant clutter, and small product images that obscured recognizable packaging. Key actions like Add to Cart and Clip Coupon were non-intuitive or hidden, while sales and promotions lacked visibility. Navigation and filters required too many steps to access, while misaligned pricing made comparison difficult.",
+          content: "We hypothesized that underperformance—especially on mobile—stemmed from excessive scrolling, redundant clutter, and small product images that obscured recognizable packaging. Key actions like Add to Cart and Clip Coupon were non-intuitive or hidden, while sales and promotions lacked visibility. Navigation and filters required too many steps to access, while misaligned pricing made comparison difficult, causing us to miss opportunities to surface relevant recommendations.",
         },
         {
           type: "heading",
@@ -87,8 +100,61 @@ export default function ShoppingModernization() {
         },
         {
           type: "image",
+          src: "/images/shopping-animated.gif",
+          alt: "Animated walkthrough of the redesigned shopping experience",
+        },
+        {
+          type: "image",
+          src: "/images/shopping-solution1.png",
+          alt: "Redesigned product listing page",
+        },
+        {
+          type: "image",
+          src: "/images/shopping-solution2.png",
+          alt: "Redesigned product detail page",
+        },
+        {
+          type: "image",
+          src: "/images/shopping-solution3.png",
+          alt: "Redesigned shopping experience across platforms",
+        },
+        {
+          type: "image",
           src: "/images/shopping-results.png",
           alt: "Redesigned product listing and product detail pages",
+        },
+        {
+          type: "heading",
+          content: "Sample Design Documents",
+        },
+        {
+          type: "text",
+          content: "To guarantee a smooth, accurate build, we provided the engineering team with detailed design specifications, annotations, and reusable component libraries.",
+        },
+        {
+          type: "image",
+          src: "/images/shopping-specs1.png",
+          alt: "Key Chung, a designer on my team, created these mockups showing the user flow for a cart-addition on the app",
+        },
+        {
+          type: "image",
+          src: "/images/shopping-specs2.png",
+          alt: "Key Chung, a designer on my team, created this mockup showing the user flow for a cart-addition on the app",
+        },
+        {
+          type: "image",
+          src: "/images/shopping-specs3.png",
+          alt: "Design specification document",
+        },
+        {
+          type: "image",
+          src: "/images/shopping-specs4.png",
+          alt: "Design specification document",
+        },
+        {
+          type: "image",
+          src: "/images/shopping-specs5.png",
+          alt: "Design specification document",
         },
       ]}
     />
