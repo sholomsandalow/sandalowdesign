@@ -44,6 +44,7 @@ const projects = [
       "AI-driven forecasting workflow that transformed photo inventory management, reducing photo downtime by 70%.",
     tags: ["AI/ML", "Mobile", "Inventory"],
     href: "/case-study/photo-forecasting",
+    image: "/images/photo-hero.png",
   },
   {
     title: "Catalog Enrichment Platform",
@@ -51,6 +52,7 @@ const projects = [
       "Empowering Walgreens vendors to deliver rich, detailed product descriptions, enhancing customer experience and driving growth.",
     tags: ["Enterprise", "B2B", "Platform"],
     href: "/case-study/catalog-enrichment",
+    image: "/images/catalog-hero.png",
   },
   {
     title: "Haemonetics Blood Donation Software",
@@ -58,6 +60,7 @@ const projects = [
       "Transforming meticulous data entry into a seamless, patient-focused experience, boosting efficiency for staff and donors.",
     tags: ["Healthcare", "Mobile", "UX Research"],
     href: "/case-study/haemonetics",
+    image: "/images/haemonetics-cover.png",
   },
   {
     title: "Spyder by Datacolor",
@@ -65,6 +68,7 @@ const projects = [
       "Transforming Spyder from a professional tool to an intuitive experience for all photographers.",
     tags: ["Consumer", "Desktop", "Redesign"],
     href: "/case-study/spyder-datacolor",
+    image: "/images/spyder-hero.png",
   },
 ];
 
