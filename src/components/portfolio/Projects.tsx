@@ -36,7 +36,7 @@ const projects = [
       "Enhancing critical and underperforming pages to maximize clarity, efficiency, and conversion throughout the shopping flow.",
     tags: ["UX Strategy", "Redesign", "Analytics"],
     href: "/case-study/shopping-modernization",
-    image: caseShopping,
+    image: "/images/shopping-hero.png",
   },
   {
     title: "AI-Powered Photo Supply Forecasting",
