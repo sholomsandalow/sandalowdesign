@@ -3,12 +3,16 @@ import CaseStudyLayout from "@/components/portfolio/CaseStudyLayout";
 export default function Haemonetics() {
   return (
     <CaseStudyLayout
-      title="Haemonetics — Blood Donation Software"
-      subtitle="Revolutionizing blood supply chain management. Transforming meticulous data entry into a seamless, patient-focused experience, boosting efficiency and satisfaction for both staff and donors."
-      heroImage="/images/haemonetics-hero.png"
+      title="Revolutionizing blood supply chain management."
+      subtitle="Haemonetics' redesigned software and handheld devices transformed meticulous data entry into a seamless, patient-focused experience, boosting efficiency and satisfaction for both staff and donors."
+      heroImage="/images/haemonetics-hero2.png"
       role="Senior UI Designer"
       platform="Handheld Medical Devices"
       sections={[
+        {
+          type: "text",
+          content: "Haemonetics provides software that hospitals, blood donation centers and blood banks use to manage the blood supply chain.",
+        },
         {
           type: "heading",
           content: "Challenge",
@@ -20,7 +24,12 @@ export default function Haemonetics() {
         {
           type: "image",
           src: "/images/haemonetics-old.jpg",
-          alt: "The previous blood collection software installed on a makeshift mobile computing workstation, shared among phlebotomists and wheeled between patients",
+          alt: "The previous blood collection software installed on a makeshift mobile computing workstation. It had to be shared among phlebotomists and wheeled between patients, creating delays and irritable patients.",
+        },
+        {
+          type: "image",
+          src: "/images/haemonetics-old2.jpg",
+          alt: "An additional medical computing station showing the previous blood collection software. Data entry was extensive, errors commonplace, and frustration with the system high.",
         },
         {
           type: "heading",
@@ -32,19 +41,19 @@ export default function Haemonetics() {
         },
         {
           type: "text",
-          content: "At Pathfinder, I spearheaded a comprehensive research and ethnography initiative with a colleague. We conducted extensive fieldwork in blood donation centers, blood banks, and hospitals, interviewing users of the existing technology and observing their workflows. Through meticulous documentation, I identified key inefficiencies in the current processes.",
-        },
-        {
-          type: "text",
-          content: "Collaborating closely with product and engineering teams, I led the design, review, and testing of new interfaces for handheld devices. These new interfaces significantly streamlined operations, reducing steps and making tasks faster, easier, and less frustrating for users.",
+          content: "At Pathfinder, I spearheaded a comprehensive research and ethnography initiative with a colleague. We conducted extensive fieldwork in blood donation centers, blood banks, and hospitals, interviewing users of the existing technology and observing their workflows. Through meticulous documentation, I identified key inefficiencies in the current processes. Collaborating closely with product and engineering teams, I led the design, review, and testing of new interfaces for handheld devices. These new interfaces significantly streamlined operations, reducing steps and making tasks faster, easier, and less frustrating for users.",
         },
         {
           type: "heading",
           content: "Design Process",
         },
         {
+          type: "caption",
+          content: "Early sketches of workflows and screen designs",
+        },
+        {
           type: "text",
-          content: "Our initial designs began as simple hand sketches and were refined through months of iterative reviews with clients and stakeholders. We developed and tested prototypes and invested many hours in mapping user flows on whiteboards.",
+          content: "Our initial designs began as simple hand sketches and were refined through months of iterative reviews with clients and stakeholders. We developed and tested prototypes and invested many hours in mapping user flows on whiteboards. The final design introduced several key improvements over the existing product.",
         },
         {
           type: "heading",
@@ -52,11 +61,7 @@ export default function Haemonetics() {
         },
         {
           type: "text",
-          content: "The redesigned interface for the blood donor intake process at reception was tailored to easily recognize returning donors, reducing duplicate records and minimizing wait times. Phlebotomists were equipped with new handheld devices featuring user-friendly software for at-a-glance data entry, ensuring their focus remained on the patients.",
-        },
-        {
-          type: "text",
-          content: "Form fields, labels, and buttons were made larger and more tap-friendly, with color-coded alerts for quick communication. Data entry fields were organized into discrete, ordered steps, enhancing efficiency. Additionally, new interfaces streamlined the storage and scanning of blood packs, reducing human error.",
+          content: "The redesigned interface for the blood donor intake process at reception was tailored to easily recognize returning donors, reducing duplicate records and minimizing wait times. Phlebotomists were equipped with new handheld devices featuring user-friendly software for at-a-glance data entry, ensuring their focus remained on the patients. Form fields, labels, and buttons were made larger and more tap-friendly, with color-coded alerts for quick communication. Data entry fields were organized into discrete, ordered steps, enhancing efficiency. Additionally, new interfaces streamlined the storage and scanning of blood packs, reducing human error.",
         },
         {
           type: "heading",
@@ -64,7 +69,20 @@ export default function Haemonetics() {
         },
         {
           type: "text",
-          content: "By allowing the healthcare practitioner to focus more on their patients and less on data-entry, the new hardware and software solutions made the blood donation, collection, and storage processes more efficient and satisfying, directly benefiting both staff and patients. The simple linear flow, large tap targets and iconography made operating the software easy and quick, allowing the phlebotomists to focus their attention on the patient.",
+          content: "By allowing the healthcare practitioner to focus more on their patients and less on data-entry, the new hardware and software solutions made the blood donation, collection, and storage processes more efficient and satisfying, directly benefiting both staff and patients.",
+        },
+        {
+          type: "caption",
+          content: "Testing the new software on the mobile medical device it was installed on for use during blood collection",
+        },
+        {
+          type: "image",
+          src: "/images/haemonetics-device.jpg",
+          alt: "The new handheld medical device running the redesigned blood collection software",
+        },
+        {
+          type: "text",
+          content: "The simple linear flow, large tap targets and iconography made operating the software easy and quick, allowing the phlebotomists to focus their attention on the patient.",
         },
       ]}
     />
