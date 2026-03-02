@@ -5,7 +5,7 @@ export default function Haemonetics() {
     <CaseStudyLayout
       title="Revolutionizing blood supply chain management."
       subtitle="Haemonetics' redesigned software and handheld devices transformed meticulous data entry into a seamless, patient-focused experience, boosting efficiency and satisfaction for both staff and donors."
-      heroImage="/images/haemonetics-hero2.png"
+      heroImage="/images/haemonetics-cover.png"
       role="Senior UI Designer"
       platform="Handheld Medical Devices"
       sections={[
