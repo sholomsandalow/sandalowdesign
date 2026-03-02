@@ -3,11 +3,12 @@ import { Link } from "react-router-dom";
 import { useEffect } from "react";
 
 interface CaseStudySection {
-  type: "text" | "image" | "heading" | "subheading" | "caption" | "stats";
+  type: "text" | "image" | "heading" | "subheading" | "caption" | "stats" | "image-grid";
   content?: string;
   src?: string;
   alt?: string;
   items?: { value: string; label: string }[];
+  images?: { src: string; alt: string }[];
 }
 
 interface CaseStudyLayoutProps {
@@ -159,6 +160,26 @@ export default function CaseStudyLayout({
                         <p className="font-display text-3xl text-primary">{item.value}</p>
                         <p className="text-sm text-muted-foreground mt-1">{item.label}</p>
                       </div>
+                    ))}
+                  </div>
+                );
+              case "image-grid":
+                return (
+                  <div key={i} className="grid grid-cols-1 md:grid-cols-2 gap-6 my-10">
+                    {section.images?.map((img, j) => (
+                      <figure key={j}>
+                        <img
+                          src={img.src}
+                          alt={img.alt || ""}
+                          className="w-full rounded-lg border border-border"
+                          loading="lazy"
+                        />
+                        {img.alt && (
+                          <figcaption className="text-xs text-muted-foreground mt-3 text-center italic">
+                            {img.alt}
+                          </figcaption>
+                        )}
+                      </figure>
                     ))}
                   </div>
                 );
