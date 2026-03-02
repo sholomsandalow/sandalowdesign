@@ -22,14 +22,17 @@ export default function Haemonetics() {
           content: "Hospitals and blood donation institutions are mandated by public health regulations to maintain extensive records for every transaction, necessitating meticulous data entry at every step. The existing technology was inadequate for this task, with too few computer workstations and an ill-suited interface from Haemonetics, resulting in phlebotomists focusing more on data entry than on donors. This led to significant frustration among employees and poor patient experiences.",
         },
         {
-          type: "image",
-          src: "/images/haemonetics-old.jpg",
-          alt: "The previous blood collection software installed on a makeshift mobile computing workstation. It had to be shared among phlebotomists and wheeled between patients, creating delays and irritable patients.",
-        },
-        {
-          type: "image",
-          src: "/images/haemonetics-old2.jpg",
-          alt: "An additional medical computing station showing the previous blood collection software. Data entry was extensive, errors commonplace, and frustration with the system high.",
+          type: "image-grid",
+          images: [
+            {
+              src: "/images/haemonetics-old.jpg",
+              alt: "The previous blood collection software installed on a makeshift mobile computing workstation. It had to be shared among phlebotomists and wheeled between patients, creating delays and irritable patients.",
+            },
+            {
+              src: "/images/haemonetics-old2.jpg",
+              alt: "An additional medical computing station showing the previous blood collection software. Data entry was extensive, errors commonplace, and frustration with the system high.",
+            },
+          ],
         },
         {
           type: "heading",
