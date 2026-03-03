@@ -92,12 +92,9 @@ export default function Haemonetics() {
           content: "Testing the new software on the mobile medical device it was installed on for use during blood collection",
         },
         {
-          type: "image",
+          type: "image-text",
           src: "/images/haemonetics-device.jpg",
           alt: "The new handheld medical device running the redesigned blood collection software",
-        },
-        {
-          type: "text",
           content: "The simple linear flow, large tap targets and iconography made operating the software easy and quick, allowing the phlebotomists to focus their attention on the patient.",
         },
         {
