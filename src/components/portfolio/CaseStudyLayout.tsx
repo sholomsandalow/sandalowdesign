@@ -165,7 +165,7 @@ export default function CaseStudyLayout({
                 );
               case "image-text":
                 return (
-                  <div key={i} className="grid grid-cols-1 md:grid-cols-[1fr_1fr] gap-8 my-10 items-center">
+                  <div key={i} className="grid grid-cols-1 md:grid-cols-[1fr_2fr] gap-8 my-10 items-center">
                     <figure className="flex justify-center">
                       <img
                         src={section.src}
