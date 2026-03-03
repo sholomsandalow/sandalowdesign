@@ -100,6 +100,49 @@ export default function Haemonetics() {
           type: "text",
           content: "The simple linear flow, large tap targets and iconography made operating the software easy and quick, allowing the phlebotomists to focus their attention on the patient.",
         },
+        {
+          type: "heading",
+          content: "Sample Design Documents",
+        },
+        {
+          type: "image-grid",
+          images: [
+            {
+              src: "/images/haemonetics-wireframe1.png",
+              alt: "Battery and signal indicators specification for the handheld device login screen",
+            },
+            {
+              src: "/images/haemonetics-wireframe2.png",
+              alt: "Start screen wireframe showing bleed scan, donor info, and sequential task flow",
+            },
+          ],
+        },
+        {
+          type: "image-grid",
+          images: [
+            {
+              src: "/images/haemonetics-wireframe3.png",
+              alt: "Login screen wireframe with badge scan and password entry fields",
+            },
+            {
+              src: "/images/haemonetics-wireframe4.png",
+              alt: "Select Arm data entry screen with Right, Left, and Both options",
+            },
+          ],
+        },
+        {
+          type: "image-grid",
+          images: [
+            {
+              src: "/images/haemonetics-wireframe5.png",
+              alt: "Plasma Loss data entry screen with numeric keypad for value input",
+            },
+            {
+              src: "/images/haemonetics-wireframe6.png",
+              alt: "Draw Volume data entry screen with scrollable selection list",
+            },
+          ],
+        },
       ]}
     />
   );
