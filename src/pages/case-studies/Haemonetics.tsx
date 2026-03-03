@@ -108,6 +108,19 @@ export default function Haemonetics() {
           type: "image-grid",
           images: [
             {
+              src: "/images/haemonetics-wireframe-taskflow.png",
+              alt: "Task flow diagram showing login, ID bleed screens, action screens, and finish sequence for the handheld device",
+            },
+            {
+              src: "/images/haemonetics-wireframe7.png",
+              alt: "Error screen wireframe for invalid badge number with alert indicator and OK button",
+            },
+          ],
+        },
+        {
+          type: "image-grid",
+          images: [
+            {
               src: "/images/haemonetics-wireframe1.png",
               alt: "Battery and signal indicators specification for the handheld device login screen",
             },
