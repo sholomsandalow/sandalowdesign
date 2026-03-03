@@ -51,6 +51,19 @@ export default function Haemonetics() {
           content: "Design Process",
         },
         {
+          type: "image-grid",
+          images: [
+            {
+              src: "/images/haemonetics-sketches.png",
+              alt: "Workflow diagrams and screen flow sketches for the blood collection device software",
+            },
+            {
+              src: "/images/haemonetics-sketches2.png",
+              alt: "Early screen design sketches exploring tab, toggle, and rolling navigation patterns for the handheld device",
+            },
+          ],
+        },
+        {
           type: "caption",
           content: "Early sketches of workflows and screen designs",
         },
