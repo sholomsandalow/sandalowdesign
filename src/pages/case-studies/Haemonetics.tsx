@@ -94,7 +94,7 @@ export default function Haemonetics() {
         {
           type: "image-text",
           src: "/images/haemonetics-device.jpg",
-          alt: "The new handheld medical device running the redesigned blood collection software",
+          alt: "The Redesigned Software on the Handheld Device",
           content: "The simple linear flow, large tap targets and iconography made operating the software easy and quick, allowing the phlebotomists to focus their attention on the patient.",
         },
         {

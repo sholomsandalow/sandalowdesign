@@ -165,18 +165,23 @@ export default function CaseStudyLayout({
                 );
               case "image-text":
                 return (
-                  <div key={i} className="grid grid-cols-1 md:grid-cols-2 gap-8 my-10 items-center">
-                    <figure>
+                  <div key={i} className="grid grid-cols-1 md:grid-cols-[1fr_1fr] gap-8 my-10 items-center">
+                    <figure className="flex justify-center">
                       <img
                         src={section.src}
                         alt={section.alt || ""}
-                        className="w-full rounded-lg border border-border"
+                        className="w-1/2 md:w-full rounded-lg border border-border"
                         loading="lazy"
                       />
                     </figure>
-                    <p className="text-muted-foreground leading-relaxed text-base">
-                      {section.content}
-                    </p>
+                    <div>
+                      {section.alt && (
+                        <h3 className="font-display text-xl md:text-2xl mb-3 text-foreground">{section.alt}</h3>
+                      )}
+                      <p className="text-muted-foreground leading-relaxed text-base">
+                        {section.content}
+                      </p>
+                    </div>
                   </div>
                 );
               case "image-grid":
