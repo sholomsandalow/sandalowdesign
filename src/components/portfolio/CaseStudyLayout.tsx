@@ -3,12 +3,12 @@ import { Link } from "react-router-dom";
 import { useEffect } from "react";
 
 interface CaseStudySection {
-  type: "text" | "image" | "heading" | "subheading" | "caption" | "stats" | "image-grid";
+  type: "text" | "image" | "heading" | "subheading" | "caption" | "stats" | "image-grid" | "image-text";
   content?: string;
   src?: string;
   alt?: string;
-  items?: {value: string;label: string;}[];
-  images?: {src: string;alt: string;}[];
+  items?: { value: string; label: string }[];
+  images?: { src: string; alt: string }[];
 }
 
 interface CaseStudyLayoutProps {
@@ -32,7 +32,7 @@ export default function CaseStudyLayout({
   platform,
   timeline,
   impact,
-  sections
+  sections,
 }: CaseStudyLayoutProps) {
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -45,8 +45,8 @@ export default function CaseStudyLayout({
         <nav className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
           <Link
             to="/"
-            className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors">
-
+            className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors"
+          >
             <ArrowLeft size={16} />
             Back to Portfolio
           </Link>
@@ -62,8 +62,8 @@ export default function CaseStudyLayout({
           <img
             src={heroImage}
             alt={title}
-            className="w-full max-h-[600px] object-contain mx-auto" />
-
+            className="w-full max-h-[600px] object-contain mx-auto"
+          />
         </div>
       </section>
 
@@ -82,30 +82,30 @@ export default function CaseStudyLayout({
             <p className="text-xs text-muted-foreground uppercase tracking-widest mb-1">Role</p>
             <p className="text-sm font-medium text-foreground">{role}</p>
           </div>
-          {team &&
-          <div>
+          {team && (
+            <div>
               <p className="text-xs text-muted-foreground uppercase tracking-widest mb-1">Team</p>
               <p className="text-sm font-medium text-foreground">{team}</p>
             </div>
-          }
-          {platform &&
-          <div>
+          )}
+          {platform && (
+            <div>
               <p className="text-xs text-muted-foreground uppercase tracking-widest mb-1">Platform</p>
               <p className="text-sm font-medium text-foreground">{platform}</p>
             </div>
-          }
-          {timeline &&
-          <div>
+          )}
+          {timeline && (
+            <div>
               <p className="text-xs text-muted-foreground uppercase tracking-widest mb-1">Timeline</p>
               <p className="text-sm font-medium text-foreground">{timeline}</p>
             </div>
-          }
-          {impact &&
-          <div className="col-span-2 md:col-span-4">
+          )}
+          {impact && (
+            <div className="col-span-2 md:col-span-4">
               <p className="text-xs text-muted-foreground uppercase tracking-widest mb-1">Impact</p>
               <p className="text-sm font-medium text-primary">{impact}</p>
             </div>
-          }
+          )}
         </div>
 
         {/* Sections */}
@@ -116,20 +116,20 @@ export default function CaseStudyLayout({
                 return (
                   <h2 key={i} className="font-display text-3xl md:text-4xl mt-12 mb-2 text-primary">
                     {section.content}
-                  </h2>);
-
+                  </h2>
+                );
               case "subheading":
                 return (
                   <h3 key={i} className="font-display text-2xl mt-8 mb-2 text-foreground">
                     {section.content}
-                  </h3>);
-
+                  </h3>
+                );
               case "text":
                 return (
                   <p key={i} className="text-muted-foreground leading-relaxed text-base">
                     {section.content}
-                  </p>);
-
+                  </p>
+                );
               case "image":
                 return (
                   <figure key={i} className="my-10">
@@ -137,52 +137,73 @@ export default function CaseStudyLayout({
                       src={section.src}
                       alt={section.alt || ""}
                       className="w-full rounded-lg border border-border"
-                      loading="lazy" />
-
-                    {section.alt &&
-                    <figcaption className="text-xs text-muted-foreground mt-3 text-center italic">
+                      loading="lazy"
+                    />
+                    {section.alt && (
+                      <figcaption className="text-xs text-muted-foreground mt-3 text-center italic">
                         {section.alt}
                       </figcaption>
-                    }
-                  </figure>);
-
+                    )}
+                  </figure>
+                );
               case "caption":
-                return;
-
-
-
-
+                return (
+                  <p key={i} className="text-sm text-muted-foreground italic">
+                    {section.content}
+                  </p>
+                );
               case "stats":
                 return (
                   <div key={i} className="grid grid-cols-2 md:grid-cols-3 gap-6 py-8 my-4 bg-muted/30 rounded-xl px-6">
-                    {section.items?.map((item, j) =>
-                    <div key={j}>
+                    {section.items?.map((item, j) => (
+                      <div key={j}>
                         <p className="font-display text-3xl text-primary">{item.value}</p>
                         <p className="text-sm text-muted-foreground mt-1">{item.label}</p>
                       </div>
-                    )}
-                  </div>);
-
+                    ))}
+                  </div>
+                );
+              case "image-text":
+                return (
+                  <div key={i} className="grid grid-cols-1 md:grid-cols-[1fr_1fr] gap-8 my-10 items-center">
+                    <figure className="flex justify-center">
+                      <img
+                        src={section.src}
+                        alt={section.alt || ""}
+                        className="w-1/2 md:w-full rounded-lg border border-border"
+                        loading="lazy"
+                      />
+                    </figure>
+                    <div>
+                      {section.alt && (
+                        <h3 className="font-display text-xl md:text-2xl mb-3 text-foreground">{section.alt}</h3>
+                      )}
+                      <p className="text-muted-foreground leading-relaxed text-base">
+                        {section.content}
+                      </p>
+                    </div>
+                  </div>
+                );
               case "image-grid":
                 return (
                   <div key={i} className="grid grid-cols-1 md:grid-cols-2 gap-6 my-10">
-                    {section.images?.map((img, j) =>
-                    <figure key={j}>
+                    {section.images?.map((img, j) => (
+                      <figure key={j}>
                         <img
-                        src={img.src}
-                        alt={img.alt || ""}
-                        className="w-full rounded-lg border border-border"
-                        loading="lazy" />
-
-                        {img.alt &&
-                      <figcaption className="text-xs text-muted-foreground mt-3 text-center italic">
+                          src={img.src}
+                          alt={img.alt || ""}
+                          className="w-full rounded-lg border border-border"
+                          loading="lazy"
+                        />
+                        {img.alt && (
+                          <figcaption className="text-xs text-muted-foreground mt-3 text-center italic">
                             {img.alt}
                           </figcaption>
-                      }
+                        )}
                       </figure>
-                    )}
-                  </div>);
-
+                    ))}
+                  </div>
+                );
               default:
                 return null;
             }
@@ -193,13 +214,13 @@ export default function CaseStudyLayout({
         <div className="mt-20 pt-10 border-t border-border">
           <Link
             to="/"
-            className="inline-flex items-center gap-2 text-sm text-primary hover:text-foreground transition-colors font-medium">
-
+            className="inline-flex items-center gap-2 text-sm text-primary hover:text-foreground transition-colors font-medium"
+          >
             <ArrowLeft size={16} />
             Back to all case studies
           </Link>
         </div>
       </article>
-    </div>);
-
+    </div>
+  );
 }
