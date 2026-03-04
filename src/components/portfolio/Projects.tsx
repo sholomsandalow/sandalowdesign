@@ -106,11 +106,11 @@ export default function Projects() {
               }}
             >
               {project.image && (
-                <div className="aspect-[16/10] overflow-hidden bg-secondary">
+                <div className="aspect-[16/10] overflow-hidden flex items-center justify-center">
                   <img
                     src={project.image}
                     alt={project.title}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                    className="w-[90%] h-[90%] object-contain group-hover:scale-105 transition-transform duration-700"
                   />
                 </div>
               )}
