@@ -106,12 +106,12 @@ export default function ShoppingModernization() {
         {
           type: "image",
           src: "/images/shopping-solution1.png",
-          alt: "Redesigned product listing page",
+          alt: "Redesigned product details page",
         },
         {
           type: "image",
           src: "/images/shopping-solution2.png",
-          alt: "Redesigned product detail page",
+          alt: "Redesigned product listing page",
         },
         {
           type: "image",
