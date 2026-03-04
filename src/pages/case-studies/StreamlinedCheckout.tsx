@@ -8,7 +8,7 @@ export default function StreamlinedCheckout() {
       heroImage="/images/checkout-hero.png"
       role="UX Design Manager"
       platform="iOS, Android, Web"
-      impact="18% lift in conversion"
+      impact="Estimated 18% lift in conversion"
       sections={[
         {
           type: "heading",
