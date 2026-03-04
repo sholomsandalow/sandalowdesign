@@ -52,7 +52,7 @@ export default function StreamlinedCheckout() {
         {
           type: "image",
           src: "/images/checkout-abandonment.png",
-          alt: "Reasons for abandonments during checkout — simplifying checkout could lead to an 18% lift in conversion",
+          alt: "Baymard.com research on checkout abandonment",
         },
         {
           type: "image",
