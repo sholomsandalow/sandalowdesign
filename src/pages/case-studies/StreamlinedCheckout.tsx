@@ -38,7 +38,21 @@ export default function StreamlinedCheckout() {
         },
         {
           type: "text",
-          content: "Root causes included cognitive overload, time-consuming unnecessary form fills, and unclear progress indicators. Research confirmed that simplifying checkout could deliver an 18% lift in conversion.",
+          content: "Root causes included cognitive overload, time-consuming unnecessary form fills, and unclear progress indicators.",
+        },
+        {
+          type: "image",
+          src: "/images/checkout-complexity.png",
+          alt: "The current checkout process is overly complex, requiring multiple pages, excessive scrolling, and redundant information",
+        },
+        {
+          type: "text",
+          content: "Research confirmed that simplifying checkout could deliver an 18% lift in conversion.",
+        },
+        {
+          type: "image",
+          src: "/images/checkout-surveys.png",
+          alt: "Web and App survey responses highlighting customer frustration with the checkout process",
         },
         {
           type: "heading",
