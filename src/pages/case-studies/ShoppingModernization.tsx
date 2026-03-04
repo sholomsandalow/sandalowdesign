@@ -119,11 +119,6 @@ export default function ShoppingModernization() {
           alt: "Redesigned shopping experience across platforms",
         },
         {
-          type: "image",
-          src: "/images/shopping-results.png",
-          alt: "Redesigned product listing and product detail pages",
-        },
-        {
           type: "heading",
           content: "Sample Design Documents",
         },
