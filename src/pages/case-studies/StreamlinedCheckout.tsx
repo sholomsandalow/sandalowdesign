@@ -51,6 +51,11 @@ export default function StreamlinedCheckout() {
         },
         {
           type: "image",
+          src: "/images/checkout-abandonment.png",
+          alt: "Reasons for abandonments during checkout — simplifying checkout could lead to an 18% lift in conversion",
+        },
+        {
+          type: "image",
           src: "/images/checkout-surveys.png",
           alt: "Web and App survey responses highlighting customer frustration with the checkout process",
         },
