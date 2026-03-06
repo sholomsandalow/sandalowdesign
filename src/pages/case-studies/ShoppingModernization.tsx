@@ -102,6 +102,7 @@ export default function ShoppingModernization() {
           type: "image",
           src: "/images/shopping-animated.gif",
           alt: "Animated walkthrough of the redesigned shopping experience",
+          className: "md:w-1/2 md:mx-auto",
         },
         {
           type: "image",
