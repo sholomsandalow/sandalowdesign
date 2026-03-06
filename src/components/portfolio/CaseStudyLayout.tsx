@@ -4,6 +4,7 @@ import { useEffect } from "react";
 
 interface CaseStudySection {
   type: "text" | "image" | "heading" | "subheading" | "caption" | "stats" | "image-grid" | "image-text";
+  className?: string;
   content?: string;
   src?: string;
   alt?: string;
@@ -133,11 +134,11 @@ export default function CaseStudyLayout({
                 );
               case "image":
                 return (
-                  <figure key={i} className="my-10">
+                  <figure key={i} className={`my-10 ${section.className || ''}`}>
                     <img
                       src={section.src}
                       alt={section.alt || ""}
-                      className="w-full rounded-lg border border-border"
+                      className="w-full rounded-lg border border-border mx-auto"
                       loading="lazy"
                     />
                     {section.alt && (
