@@ -9,6 +9,7 @@ interface CaseStudySection {
   alt?: string;
   items?: { value: string; label: string }[];
   images?: { src: string; alt: string }[];
+  gridTemplate?: string;
 }
 
 interface CaseStudyLayoutProps {
@@ -186,7 +187,7 @@ export default function CaseStudyLayout({
                 );
               case "image-grid":
                 return (
-                  <div key={i} className="grid grid-cols-1 md:grid-cols-2 gap-6 my-10">
+                  <div key={i} className="grid grid-cols-1 md:grid-cols-2 gap-6 my-10" style={section.gridTemplate ? { gridTemplateColumns: section.gridTemplate } : undefined}>
                     {section.images?.map((img, j) => (
                       <figure key={j}>
                         <img

@@ -43,6 +43,7 @@ export default function SpyderDatacolor() {
         },
         {
           type: "image-grid",
+          gridTemplate: "1fr 2fr",
           images: [
             { src: "/images/spyder-interview-questions.jpg", alt: "Handwritten user interview questions used during usability testing sessions" },
             { src: "/images/spyder-flowchart.png", alt: "Process diagram mapping the Spyder3 Pro calibration workflow" },
