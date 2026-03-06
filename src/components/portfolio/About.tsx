@@ -67,7 +67,7 @@ export default function About() {
 
           {/* Visual side - competencies */}
           <div className="relative">
-            <div className="card-surface rounded-xl border border-border p-8">
+            <div className="rounded-xl border border-border p-8 bg-secondary/40">
               <h3 className="font-display text-2xl mb-6 text-foreground">Core Competencies</h3>
               <div className="flex flex-wrap gap-2.5">
                 {[
