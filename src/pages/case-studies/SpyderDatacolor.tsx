@@ -42,15 +42,15 @@ export default function SpyderDatacolor() {
           content: "As the Senior User Interface Designer at Pathfinder, I undertook multiple responsibilities for this project. My primary task was to conduct usability testing on the current version of the product. Datacolor provided a list of local customers willing to participate, and I recruited a diverse group of users, ranging from novices to experienced photographers, to test the software.",
         },
         {
-          type: "heading",
-          content: "Solution",
-        },
-        {
           type: "image-grid",
           images: [
             { src: "/images/spyder-interview-questions.jpg", alt: "Handwritten user interview questions used during usability testing sessions" },
             { src: "/images/spyder-flowchart.png", alt: "Process diagram mapping the Spyder3 Pro calibration workflow" },
           ],
+        },
+        {
+          type: "heading",
+          content: "Solution",
         },
         {
           type: "text",
