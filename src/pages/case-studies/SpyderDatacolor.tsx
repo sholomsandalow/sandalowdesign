@@ -46,6 +46,13 @@ export default function SpyderDatacolor() {
           content: "Solution",
         },
         {
+          type: "image-grid",
+          images: [
+            { src: "/images/spyder-interview-questions.jpg", alt: "Handwritten user interview questions used during usability testing sessions" },
+            { src: "/images/spyder-flowchart.png", alt: "Process diagram mapping the Spyder3 Pro calibration workflow" },
+          ],
+        },
+        {
           type: "text",
           content: "Usability testing revealed that the existing software interface was heavily geared towards expert users, with steps that were poorly explained, technical jargon that was not user-friendly, and a lack of clear differentiation between basic and advanced workflows. Additionally, the process of attaching the device to the monitor and calibrating it was not intuitive, with user instructions that were difficult to follow.",
         },
