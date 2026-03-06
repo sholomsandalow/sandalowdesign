@@ -122,7 +122,7 @@ export default function Skills() {
             }`}
             style={{ transitionDelay: inView ? "400ms" : "0ms" }}
           >
-            <div className="card-surface rounded-xl border border-border p-6 sticky top-24">
+            <div className="rounded-xl border border-border p-6 sticky top-24 bg-secondary/40">
               <h3 className="font-display text-lg mb-4 text-primary">
                 Design & Technology
               </h3>
