@@ -59,8 +59,13 @@ const experience = [
 ];
 
 const tools = [
-  "Figma", "Sketch", "Axure", "Adobe CS", "HTML/CSS/JS", "GitHub",
-  "Jira", "ADO", "Analytics", "Gen AI",
+  "Adobe XD", "Sketch", "Figma", "Miro", "Axure", "Jira", "ADO", "GitHub",
+  "HTML/CSS/JS", "Gen AI", "Analytics", "User-Centered Design", "Wireframing",
+  "Prototyping", "Journey Maps", "Usability Testing", "Information Architecture",
+  "Requirements Gathering", "Design Mentoring", "Design Systems", "Digital Strategy",
+  "Creative Direction", "Agile/Lean UX", "Mobile Design", "Azure DevOps", "AI",
+  "Web Analytics", "Visual Design", "Accessibility", "Inclusive Design",
+  "Storyboarding", "User Journeys", "Mobile App Design",
 ];
 
 export default function Skills() {
