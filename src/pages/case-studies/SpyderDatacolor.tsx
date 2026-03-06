@@ -69,6 +69,15 @@ export default function SpyderDatacolor() {
           type: "text",
           content: "By fundamentally redesigning the software user interface rather than merely re-skinning it, Datacolor successfully launched a more user-friendly and satisfying product. The improved interface addressed both novice and professional photographers' needs, enhancing the overall user experience and solidifying Spyder3's position in the market.",
         },
+        {
+          type: "image-grid",
+          gridTemplate: "1fr 1fr 1fr",
+          images: [
+            { src: "/images/spyder-welcome.jpg", alt: "Welcome screen with calibration checklist for warm up, lighting, display controls, and device connection" },
+            { src: "/images/spyder-display-type.jpg", alt: "Display type selection screen allowing users to choose between CRT, LCD, Laptop, and Projector" },
+            { src: "/images/spyder-visual-guide.jpg", alt: "Visual guide screen showing the Spyder device with real-time color, kelvin, and luminance readings" },
+          ],
+        },
       ]}
     />
   );
