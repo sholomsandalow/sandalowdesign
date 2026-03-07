@@ -86,19 +86,12 @@ export default function PhotoForecasting() {
           alt: "Extended design system components for the AI-driven workflow",
         },
         {
-          type: "image",
-          src: "/images/photo-styleguide1.png",
-          alt: "Color, typography, shadows, and iconography guidelines for the Walgreens Android UI library",
-        },
-        {
-          type: "image",
-          src: "/images/photo-styleguide2.png",
-          alt: "Responsive layout specifications for mobile, tablet, and desktop breakpoints",
-        },
-        {
-          type: "image",
-          src: "/images/photo-styleguide3.png",
-          alt: "List component patterns for phone and tablet form factors",
+          type: "carousel",
+          images: [
+            { src: "/images/photo-styleguide1.png", alt: "Color, typography, shadows, and iconography guidelines for the Walgreens Android UI library" },
+            { src: "/images/photo-styleguide2.png", alt: "Responsive layout specifications for mobile, tablet, and desktop breakpoints" },
+            { src: "/images/photo-styleguide3.png", alt: "List component patterns for phone and tablet form factors" },
+          ],
         },
       ]}
     />
