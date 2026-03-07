@@ -1,9 +1,9 @@
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft, ChevronLeft, ChevronRight } from "lucide-react";
 import { Link } from "react-router-dom";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 
 interface CaseStudySection {
-  type: "text" | "image" | "heading" | "subheading" | "caption" | "stats" | "image-grid" | "image-text";
+  type: "text" | "image" | "heading" | "subheading" | "caption" | "stats" | "image-grid" | "image-text" | "carousel";
   className?: string;
   content?: string;
   src?: string;
@@ -206,6 +206,8 @@ export default function CaseStudyLayout({
                     ))}
                   </div>
                 );
+              case "carousel":
+                return <ImageCarousel key={i} images={section.images || []} />;
               default:
                 return null;
             }
