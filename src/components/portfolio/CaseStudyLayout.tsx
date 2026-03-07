@@ -25,6 +25,49 @@ interface CaseStudyLayoutProps {
   sections: CaseStudySection[];
 }
 
+function ImageCarousel({ images }: { images: { src: string; alt: string }[] }) {
+  const [current, setCurrent] = useState(0);
+  const prev = () => setCurrent((c) => (c - 1 + images.length) % images.length);
+  const next = () => setCurrent((c) => (c + 1) % images.length);
+
+  return (
+    <figure className="my-10 relative">
+      <div className="overflow-hidden rounded-lg border border-border">
+        <img
+          src={images[current].src}
+          alt={images[current].alt || ""}
+          className="w-full transition-opacity duration-300"
+          loading="lazy"
+        />
+      </div>
+      <div className="flex items-center justify-center gap-4 mt-4">
+        <button
+          onClick={prev}
+          className="p-2 rounded-full border border-border hover:bg-muted transition-colors"
+          aria-label="Previous slide"
+        >
+          <ChevronLeft size={18} />
+        </button>
+        <span className="text-sm text-muted-foreground">
+          {current + 1} / {images.length}
+        </span>
+        <button
+          onClick={next}
+          className="p-2 rounded-full border border-border hover:bg-muted transition-colors"
+          aria-label="Next slide"
+        >
+          <ChevronRight size={18} />
+        </button>
+      </div>
+      {images[current].alt && (
+        <figcaption className="text-xs text-muted-foreground mt-2 text-center italic">
+          {images[current].alt}
+        </figcaption>
+      )}
+    </figure>
+  );
+}
+
 export default function CaseStudyLayout({
   title,
   subtitle,
