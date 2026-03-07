@@ -81,13 +81,9 @@ export default function PhotoForecasting() {
           content: "We extended the design system to accommodate the new AI driven workflow (credit goes to JJ Liwanag from my team, who built the original design system).",
         },
         {
-          type: "image",
-          src: "/images/photo-system.png",
-          alt: "Extended design system components for the AI-driven workflow",
-        },
-        {
           type: "carousel",
           images: [
+            { src: "/images/photo-system.png", alt: "Extended design system components for the AI-driven workflow" },
             { src: "/images/photo-styleguide1.png", alt: "Color, typography, shadows, and iconography guidelines for the Walgreens Android UI library" },
             { src: "/images/photo-styleguide2.png", alt: "Responsive layout specifications for mobile, tablet, and desktop breakpoints" },
             { src: "/images/photo-styleguide3.png", alt: "List component patterns for phone and tablet form factors" },

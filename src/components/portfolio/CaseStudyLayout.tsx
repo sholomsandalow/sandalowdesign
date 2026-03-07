@@ -27,16 +27,31 @@ interface CaseStudyLayoutProps {
 
 function ImageCarousel({ images }: { images: { src: string; alt: string }[] }) {
   const [current, setCurrent] = useState(0);
+  const [touchStart, setTouchStart] = useState<number | null>(null);
   const prev = () => setCurrent((c) => (c - 1 + images.length) % images.length);
   const next = () => setCurrent((c) => (c + 1) % images.length);
 
+  const handleTouchStart = (e: React.TouchEvent) => setTouchStart(e.touches[0].clientX);
+  const handleTouchEnd = (e: React.TouchEvent) => {
+    if (touchStart === null) return;
+    const diff = touchStart - e.changedTouches[0].clientX;
+    if (Math.abs(diff) > 50) {
+      diff > 0 ? next() : prev();
+    }
+    setTouchStart(null);
+  };
+
   return (
     <figure className="my-10 relative">
-      <div className="overflow-hidden rounded-lg border border-border">
+      <div
+        className="overflow-hidden rounded-lg border border-border cursor-grab active:cursor-grabbing"
+        onTouchStart={handleTouchStart}
+        onTouchEnd={handleTouchEnd}
+      >
         <img
           src={images[current].src}
           alt={images[current].alt || ""}
-          className="w-full transition-opacity duration-300"
+          className="w-full transition-opacity duration-300 pointer-events-none"
           loading="lazy"
         />
       </div>
