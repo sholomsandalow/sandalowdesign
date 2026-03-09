@@ -82,7 +82,7 @@ function ImageCarousel({ images, className }: { images: { src: string; alt: stri
       {lightbox && (
         <ImageLightbox src={lightbox.src} alt={lightbox.alt} onClose={() => setLightbox(null)} />
       )}
-      <figure className="my-10 relative">
+      <figure className={`my-10 relative ${className || ''}`}>
         <div
           className="overflow-hidden rounded-lg border border-border cursor-pointer"
           onTouchStart={handleTouchStart}
