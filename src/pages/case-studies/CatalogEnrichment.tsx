@@ -64,9 +64,15 @@ export default function CatalogEnrichment() {
           content: "Sample Screen Designs",
         },
         {
-          type: "image",
-          src: "/images/catalog-screens1.png",
-          alt: "Catalog Enrichment Platform screen designs",
+          type: "carousel",
+          images: [
+            { src: "/images/catalog-dashboard.png", alt: "Dashboard — action items, recent activity, and quick links at a glance" },
+            { src: "/images/catalog-catalog.png", alt: "Catalog view — search, filter, and manage product listings" },
+            { src: "/images/catalog-revisions.png", alt: "Revision Requests — track and resolve item correction requests" },
+            { src: "/images/catalog-itemdetail.png", alt: "Item Detail — edit product metadata, images, and submission status" },
+            { src: "/images/catalog-shipsamples.png", alt: "Ship Samples — manage physical sample shipments and tracking" },
+            { src: "/images/catalog-screens1.png", alt: "Additional platform screen designs" },
+          ],
         },
         {
           type: "heading",
