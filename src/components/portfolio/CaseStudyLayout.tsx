@@ -120,7 +120,6 @@ function ImageCarousel({ images, className }: { images: { src: string; alt: stri
             <ChevronRight size={18} />
           </button>
         </div>
-        )}
       </figure>
     </>
   );
