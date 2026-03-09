@@ -96,7 +96,12 @@ function ImageCarousel({ images, className }: { images: { src: string; alt: stri
             loading="lazy"
           />
         </div>
-        <div className="flex items-center justify-center gap-4 mt-4">
+        {images[current].alt && (
+          <figcaption className="text-xs text-muted-foreground mt-3 text-center italic">
+            {images[current].alt}
+          </figcaption>
+        )}
+        <div className="flex items-center justify-center gap-4 mt-3">
           <button
             onClick={prev}
             className="p-2 rounded-full border border-border hover:bg-muted transition-colors"
@@ -115,10 +120,6 @@ function ImageCarousel({ images, className }: { images: { src: string; alt: stri
             <ChevronRight size={18} />
           </button>
         </div>
-        {images[current].alt && (
-          <figcaption className="text-xs text-muted-foreground mt-2 text-center italic">
-            {images[current].alt}
-          </figcaption>
         )}
       </figure>
     </>
