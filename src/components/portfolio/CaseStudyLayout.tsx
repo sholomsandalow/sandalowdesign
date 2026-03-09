@@ -307,7 +307,7 @@ export default function CaseStudyLayout({
                   </div>
                 );
               case "carousel":
-                return <ImageCarousel key={i} images={section.images || []} />;
+                return <ImageCarousel key={i} images={section.images || []} className={section.className} />;
               default:
                 return null;
             }
