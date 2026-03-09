@@ -65,6 +65,7 @@ export default function CatalogEnrichment() {
         },
         {
           type: "carousel",
+          className: "md:max-w-[85%] mx-auto",
           images: [
             { src: "/images/catalog-dashboard.png", alt: "Dashboard — action items, recent activity, and quick links at a glance" },
             { src: "/images/catalog-catalog.png", alt: "Catalog view — search, filter, and manage product listings" },

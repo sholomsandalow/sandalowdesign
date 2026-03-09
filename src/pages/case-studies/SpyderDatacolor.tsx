@@ -71,6 +71,7 @@ export default function SpyderDatacolor() {
         },
         {
           type: "carousel",
+          className: "md:max-w-[85%] mx-auto",
           images: [
             { src: "/images/spyder-welcome.jpg", alt: "Welcome screen with calibration checklist for warm up, lighting, display controls, and device connection" },
             { src: "/images/spyder-display-type.jpg", alt: "Display type selection screen allowing users to choose between CRT, LCD, Laptop, and Projector" },

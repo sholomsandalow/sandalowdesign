@@ -60,7 +60,7 @@ interface CaseStudyLayoutProps {
   sections: CaseStudySection[];
 }
 
-function ImageCarousel({ images }: { images: { src: string; alt: string }[] }) {
+function ImageCarousel({ images, className }: { images: { src: string; alt: string }[]; className?: string }) {
   const [current, setCurrent] = useState(0);
   const [touchStart, setTouchStart] = useState<number | null>(null);
   const [lightbox, setLightbox] = useState<{ src: string; alt: string } | null>(null);
@@ -82,7 +82,7 @@ function ImageCarousel({ images }: { images: { src: string; alt: string }[] }) {
       {lightbox && (
         <ImageLightbox src={lightbox.src} alt={lightbox.alt} onClose={() => setLightbox(null)} />
       )}
-      <figure className="my-10 relative">
+      <figure className={`my-10 relative ${className || ''}`}>
         <div
           className="overflow-hidden rounded-lg border border-border cursor-pointer"
           onTouchStart={handleTouchStart}
@@ -307,7 +307,7 @@ export default function CaseStudyLayout({
                   </div>
                 );
               case "carousel":
-                return <ImageCarousel key={i} images={section.images || []} />;
+                return <ImageCarousel key={i} images={section.images || []} className={section.className} />;
               default:
                 return null;
             }
