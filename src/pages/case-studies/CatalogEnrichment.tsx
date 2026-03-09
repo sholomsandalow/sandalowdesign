@@ -82,6 +82,19 @@ export default function CatalogEnrichment() {
             { src: "/images/catalog-screens1.png", alt: "Additional platform screen designs" },
           ],
         },
+        {
+          type: "heading",
+          content: "Sample Design Documents",
+        },
+        {
+          type: "carousel",
+          className: "md:max-w-[85%] mx-auto",
+          images: [
+            { src: "/images/catalog-wireframe1.png", alt: "Wireframe — blank item import template download flow with product type selection" },
+            { src: "/images/catalog-wireframe2.png", alt: "Wireframe — item setup form with product type selection and field validation" },
+            { src: "/images/catalog-wireframe3.png", alt: "Wireframe — bulk product type assignment modal with search and confirmation states" },
+          ],
+        },
       ]}
     />
   );
