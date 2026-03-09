@@ -60,7 +60,7 @@ interface CaseStudyLayoutProps {
   sections: CaseStudySection[];
 }
 
-function ImageCarousel({ images }: { images: { src: string; alt: string }[] }) {
+function ImageCarousel({ images, className }: { images: { src: string; alt: string }[]; className?: string }) {
   const [current, setCurrent] = useState(0);
   const [touchStart, setTouchStart] = useState<number | null>(null);
   const [lightbox, setLightbox] = useState<{ src: string; alt: string } | null>(null);
