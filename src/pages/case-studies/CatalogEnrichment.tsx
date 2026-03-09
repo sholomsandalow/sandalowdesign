@@ -56,6 +56,18 @@ export default function CatalogEnrichment() {
         },
         {
           type: "heading",
+          content: "Outcomes",
+        },
+        {
+          type: "text",
+          content: "The implementation of the new platform delivered significant, measurable results. Resource efficiency improved as automation of repetitive tasks drastically decreased the internal resources and effort required by Walgreens specialists.",
+        },
+        {
+          type: "text",
+          content: "By facilitating the submission of rich, high-quality product metadata, we significantly improved the findability and discoverability of items in our catalog, directly enhancing the overall customer shopping experience. The launch and adoption of CEP have fundamentally improved the efficiency and accuracy of product management.",
+        },
+        {
+          type: "heading",
           content: "Sample Screen Designs",
         },
         {
@@ -69,18 +81,6 @@ export default function CatalogEnrichment() {
             { src: "/images/catalog-shipsamples.png", alt: "Ship Samples — manage physical sample shipments and tracking" },
             { src: "/images/catalog-screens1.png", alt: "Additional platform screen designs" },
           ],
-        },
-        {
-          type: "heading",
-          content: "Outcomes",
-        },
-        {
-          type: "text",
-          content: "The implementation of the new platform delivered significant, measurable results. Resource efficiency improved as automation of repetitive tasks drastically decreased the internal resources and effort required by Walgreens specialists.",
-        },
-        {
-          type: "text",
-          content: "By facilitating the submission of rich, high-quality product metadata, we significantly improved the findability and discoverability of items in our catalog, directly enhancing the overall customer shopping experience. The launch and adoption of CEP have fundamentally improved the efficiency and accuracy of product management.",
         },
       ]}
     />
