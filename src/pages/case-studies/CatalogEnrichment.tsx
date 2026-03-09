@@ -55,11 +55,6 @@ export default function CatalogEnrichment() {
           content: "We developed rapid prototypes for user testing and iterated continuously, incorporating feedback from our internal business and technical stakeholders, as well as key vendor representatives. Upon completion of the design process, we delivered multiple sets of wireframes with detailed instructional annotations.",
         },
         {
-          type: "image",
-          src: "/images/catalog-process1.png",
-          alt: "Research and design process documentation",
-        },
-        {
           type: "heading",
           content: "Sample Screen Designs",
         },
