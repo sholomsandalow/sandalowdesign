@@ -11,8 +11,13 @@ function useInView(threshold = 0.1) {
     const el = ref.current;
     if (!el) return;
     const obs = new IntersectionObserver(
-      ([entry]) => { if (entry.isIntersecting) { setInView(true); obs.disconnect(); } },
-      { threshold }
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setInView(true);
+          obs.disconnect();
+        }
+      },
+      { threshold },
     );
     obs.observe(el);
     return () => obs.disconnect();
@@ -24,7 +29,7 @@ const projects = [
   {
     title: "Streamlined Checkout",
     description:
-      "Optimizing the checkout experience on Walgreens.com to increase conversion rates and reduce cart abandonment.",
+      "Optimizing the checkout experience on Walgreens.com and the Walgreens App to increase conversion rates and reduce cart abandonment.",
     tags: ["E-Commerce", "Conversion", "Mobile"],
     href: "/case-study/streamlined-checkout",
     image: caseCheckout,
@@ -64,8 +69,7 @@ const projects = [
   },
   {
     title: "Spyder by Datacolor",
-    description:
-      "Transforming Spyder from a professional tool to an intuitive experience for all photographers.",
+    description: "Transforming Spyder from a professional tool to an intuitive experience for all photographers.",
     tags: ["Consumer", "Desktop", "Redesign"],
     href: "/case-study/spyder-datacolor",
     image: "/images/spyder-hero.png",
@@ -79,12 +83,9 @@ export default function Projects() {
     <section id="work" className="py-28 px-6">
       <div className="max-w-6xl mx-auto">
         <div className="mb-14">
-          <p className="text-primary text-xs font-medium tracking-[0.2em] uppercase mb-4">
-            Selected Work
-          </p>
+          <p className="text-primary text-xs font-medium tracking-[0.2em] uppercase mb-4">Selected Work</p>
           <h2 className="font-display text-4xl md:text-5xl">
-            Case{" "}
-            <span className="italic text-gradient-accent">Studies.</span>
+            Case <span className="italic text-gradient-accent">Studies.</span>
           </h2>
           <p className="text-muted-foreground mt-4 max-w-lg">
             Explore these projects to see how I translate complex problems into intuitive, beautiful experiences.
@@ -118,9 +119,7 @@ export default function Projects() {
                 <h3 className="font-display text-xl mb-2 group-hover:text-gradient-accent transition-all duration-300">
                   {project.title}
                 </h3>
-                <p className="text-muted-foreground text-sm leading-relaxed mb-4">
-                  {project.description}
-                </p>
+                <p className="text-muted-foreground text-sm leading-relaxed mb-4">{project.description}</p>
                 <div className="flex flex-wrap gap-2 mb-4">
                   {project.tags.map((tag) => (
                     <span key={tag} className="text-xs px-2.5 py-1 rounded-full bg-secondary text-muted-foreground">
