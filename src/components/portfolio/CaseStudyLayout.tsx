@@ -164,7 +164,7 @@ export default function CaseStudyLayout({
           <img
             src={heroImage}
             alt={title}
-            className="w-full max-h-[600px] object-contain mx-auto"
+            className="w-full max-h-[450px] object-contain mx-auto"
           />
         </div>
       </section>
