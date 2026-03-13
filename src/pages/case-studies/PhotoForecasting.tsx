@@ -88,6 +88,12 @@ export default function PhotoForecasting() {
             "We also had to determine whether the ordering workflow should be rigid or flexible. Initially, we considered requiring users to work through the list sequentially, verifying forecasts and adding items one by one. However, after observing photo storage rooms and the process associates used to locate materials, we realized that a rigid workflow would slow them down. The more efficient approach was to allow associates to locate materials in whatever order was most convenient for them—something that varied significantly by store and by team member. Once they found an item, they could simply scan the barcode to bring up the forecasted demand and add it to the order.",
         },
         {
+          type: "image",
+          src: "/images/photo-barcode-scanning.png",
+          alt: "Store associates can scan an item's barcode to bring it up in the list, for easy ordering.",
+          className: "[&_img]:border-0",
+        },
+        {
           type: "text",
           content:
             "Finally, we had to determine how much onboarding content to include within the app for what was essentially a new ordering workflow. We ultimately decided that since this would become a regular task—typically completed by an experienced associate responsible for store operations—the interface should remain streamlined rather than cluttered with instructional content that would only be useful during the first few uses.",
