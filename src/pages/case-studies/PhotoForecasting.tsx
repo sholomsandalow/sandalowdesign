@@ -77,6 +77,11 @@ export default function PhotoForecasting() {
             "After testing prototypes with multiple store associates (who were generous with their time and feedback) we found that they did want visibility into the calculation. The recommended quantity was derived from a simple formula: forecasted demand minus current on-hand inventory. However, associates explained that the on-hand inventory values were often incorrect. As a result, we required associates to verify or adjust the on-hand inventory within the interface before moving to the next step of ordering the item.",
         },
         {
+          type: "image",
+          src: "/images/photo-ordering-ui.png",
+          alt: "Interface showing the photo supply ordering workflow with forecasted demand, current on-hand inventory, and recommended order quantity",
+        },
+        {
           type: "text",
           content:
             "We also had to determine whether the ordering workflow should be rigid or flexible. Initially, we considered requiring users to work through the list sequentially, verifying forecasts and adding items one by one. However, after observing photo storage rooms and the process associates used to locate materials, we realized that a rigid workflow would slow them down. The more efficient approach was to allow associates to locate materials in whatever order was most convenient for them—something that varied significantly by store and by team member. Once they found an item, they could simply scan the barcode to bring up the forecasted demand and add it to the order.",
