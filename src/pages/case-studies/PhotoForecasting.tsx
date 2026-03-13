@@ -79,7 +79,8 @@ export default function PhotoForecasting() {
         {
           type: "image",
           src: "/images/photo-ordering-ui.png",
-          alt: "Interface showing the photo supply ordering workflow with forecasted demand, current on-hand inventory, and recommended order quantity",
+          alt: "Interface showing the photo supply ordering workflow with forecasted demand, current on-hand inventory, and recommended order quantity. The item on the right needs on-hand inventory verification before order placement",
+          className: "[&_img]:border-0",
         },
         {
           type: "text",
