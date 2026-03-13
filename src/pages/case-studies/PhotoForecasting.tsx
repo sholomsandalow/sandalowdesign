@@ -120,7 +120,8 @@ export default function PhotoForecasting() {
         {
           type: "image",
           src: "/images/photo-mockup.png",
-          alt: "Detailed mockup showing the smart photo material order list",
+          alt: "Full user flow for Smart Photo Ordering",
+          className: "[&_img]:rounded-none [&_img]:border-0",
         },
         {
           type: "heading",
