@@ -18,7 +18,17 @@ export default function PhotoForecasting() {
         {
           type: "text",
           content:
-            'Historically, Walgreens store associates managed photo supplies (paper, ink, etc.) reactively. Orders were placed only when stock ran out, leading to frequent "out-of-stock" cancellations and customer frustration.',
+            "Historically, Walgreens store associates managed photo supplies (paper, posterboard, ink, etc.) reactively, placing orders only after stock ran out—often leading to cancellations and customer frustration.",
+        },
+        {
+          type: "text",
+          content:
+            "To address this, the team developed an AI-powered forecasting system that predicted supply demand based on historic order volume. Each month, stores would receive recommended order quantities through myInventory, the handheld software used to manage inventory and fulfill online orders.",
+        },
+        {
+          type: "text",
+          content:
+            "The team aimed to launch quickly to a small set of pilot stores to begin training the AI model and test the workflow before a chain-wide rollout ahead of the holiday season—when photo printing demand is highest and order cancellations have the greatest impact on revenue and customer satisfaction. My design team was given a tight timeline of two two-week sprints.",
         },
         {
           type: "stats",
@@ -35,12 +45,17 @@ export default function PhotoForecasting() {
         {
           type: "text",
           content:
-            "Given the two-sprint deadline, I facilitated rapid discovery workshops and led my team in on-site field research at local stores. We spent time with the associates who used the legacy system to understand the friction points of their daily environment. Using Figma, we built high-fidelity clickable prototypes to validate workflow concepts directly with store associates, ensuring our solutions were grounded in real-time user insights.",
+            "Given the compressed timeline, I facilitated rapid discovery workshops with cross-functional partners across product management, supply chain logistics, AI/ML, data science, and store operations.",
         },
         {
           type: "text",
           content:
-            'We quickly realized that while we initially envisioned a linear digital checklist, the physical reality of a stockroom is non-linear. Associates move through aisles based on physical proximity, meaning a rigid digital list would actually decrease their efficiency. We also identified a "Trust Gap" where users were hesitant to rely on AI numbers unless they felt they had the ultimate authority to override the system.',
+            "I also led my team in on-site field research at local stores. We spent time with the associates responsible for managing photo inventory and ordering supplies to understand their environment, workflow, and the friction points in their current process. These insights helped inform the design of the AI-enabled workflow and user interface.",
+        },
+        {
+          type: "text",
+          content:
+            "Using Figma, we built high-fidelity clickable prototypes to validate workflow concepts directly with store associates, ensuring that our solutions were grounded in real user insights.",
         },
         {
           type: "heading",
@@ -49,12 +64,27 @@ export default function PhotoForecasting() {
         {
           type: "text",
           content:
-            'My primary role as manager was navigating the high-level trade-offs between technical AI capabilities and human-centered retail realities. We wrestled with the concept of "explainability"—deciding exactly how much of the forecasting logic to surface in the UI.',
+            "Creating a product list for ordering might seem like a straightforward design task, but our field research and discovery workshops surfaced several important complexities and design decisions that needed to be addressed within the tight timeline.",
         },
         {
           type: "text",
           content:
-            'We ultimately decided to prioritize a clean interface that provided "just-in-time" data only when a user questioned a specific quantity. This led to a strategic pivot toward a barcode-first workflow. Instead of following a screen, associates could move through the stockroom naturally, scanning items to instantly pull up the AI forecast.',
+            "One key challenge involved the accuracy of the recommended order quantities. Early in the rollout, forecasts might be inaccurate as the AI model began training. We needed to determine how store associates would know whether the recommendations were trustworthy. Should we show how the numbers were calculated? Would that help associates correct underlying data, or would it reduce their confidence in the system?",
+        },
+        {
+          type: "text",
+          content:
+            "After testing prototypes with multiple store associates (who were generous with their time and feedback) we found that they did want visibility into the calculation. The recommended quantity was derived from a simple formula: forecasted demand minus current on-hand inventory. However, associates explained that the on-hand inventory values were often incorrect. As a result, we required associates to verify or adjust the on-hand inventory within the interface before moving to the next step of ordering the item.",
+        },
+        {
+          type: "text",
+          content:
+            "We also had to determine whether the ordering workflow should be rigid or flexible. Initially, we considered requiring users to work through the list sequentially, verifying forecasts and adding items one by one. However, after observing photo storage rooms and the process associates used to locate materials, we realized that a rigid workflow would slow them down. The more efficient approach was to allow associates to locate materials in whatever order was most convenient for them—something that varied significantly by store and by team member. Once they found an item, they could simply scan the barcode to bring up the forecasted demand and add it to the order.",
+        },
+        {
+          type: "text",
+          content:
+            "Finally, we had to determine how much onboarding content to include within the app for what was essentially a new ordering workflow. We ultimately decided that since this would become a regular task—typically completed by an experienced associate responsible for store operations—the interface should remain streamlined rather than cluttered with instructional content that would only be useful during the first few uses.",
         },
         {
           type: "heading",
@@ -63,7 +93,17 @@ export default function PhotoForecasting() {
         {
           type: "text",
           content:
-            'We extended the existing myInventory design system to include new predictive components, such as a monthly forecast dashboard and a smart bulk-submission tool. The final design allowed for a "flexible-trust" model where the AI provides the baseline, but the associate retains the power to adjust quantities before submission.',
+            "My team designed a flexible, AI-powered workflow that enabled quick and easy order submission. We created home screen alerts and notifications to let associates know when a new forecast was available, along with a product list and ordering flow that allowed store associates to locate and order photo supplies in whatever sequence was most efficient for their store environment.",
+        },
+        {
+          type: "text",
+          content:
+            "The interface was designed to present the right amount of information at the right time—allowing associates to move quickly through a repetitive task while also enabling them to correct inaccuracies in the underlying inventory data that affected the forecast.",
+        },
+        {
+          type: "text",
+          content:
+            "We extended the existing myInventory design system with new predictive components, barcode scanning and search interfaces, alert and notification modules, a monthly forecast dashboard, and a smart bulk-submission tool.",
         },
         {
           type: "image",
@@ -77,12 +117,7 @@ export default function PhotoForecasting() {
         {
           type: "text",
           content:
-            "The implementation of the AI-powered workflow fundamentally stabilized the photo supply chain. The project achieved a 70% reduction in downtime caused by cancelled or delayed customer orders. By shifting the culture from reactive panic-ordering to a proactive monthly plan, we not only improved the bottom line but also enhanced the daily work-life of store associates.",
-        },
-        {
-          type: "text",
-          content:
-            "The project proved that AI is most effective when it gets out of the way of the user, serving as a support tool rather than a rigid controller.",
+            "The AI-powered workflow was initially released to a small set of pilot stores and eventually rolled out chain-wide. The solution reduced downtime caused by cancelled or delayed customer orders by 70%. By shifting stores from reactive, last-minute ordering to proactive monthly planning, the system improved both operational performance and the day-to-day experience of store associates.",
         },
         {
           type: "text",
