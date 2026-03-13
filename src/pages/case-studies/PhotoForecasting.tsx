@@ -90,7 +90,7 @@ export default function PhotoForecasting() {
         {
           type: "image",
           src: "/images/photo-barcode-scanning.png",
-          alt: "Store associates can scan an item's barcode to bring it up in the list, for easy ordering.",
+          alt: "Instead of having to order each item in the sequence determined by the list, store associates can scan an item's barcode to bring it up directly, for easy ordering.",
           className: "[&_img]:border-0",
         },
         {
