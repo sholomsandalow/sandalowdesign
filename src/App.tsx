@@ -11,6 +11,7 @@ import PhotoForecasting from "./pages/case-studies/PhotoForecasting";
 import CatalogEnrichment from "./pages/case-studies/CatalogEnrichment";
 import Haemonetics from "./pages/case-studies/Haemonetics";
 import SpyderDatacolor from "./pages/case-studies/SpyderDatacolor";
+import TegHemostasis from "./pages/case-studies/TegHemostasis";
 
 const queryClient = new QueryClient();
 
