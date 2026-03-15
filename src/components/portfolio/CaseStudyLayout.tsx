@@ -123,6 +123,8 @@ function ImageCarousel({ images, className }: { images: { src: string; alt: stri
       </figure>
     </>
   );
+}
+
 function ImageGrid({ section }: { section: CaseStudySection }) {
   const [lightbox, setLightbox] = useState<{ src: string; alt: string } | null>(null);
 
