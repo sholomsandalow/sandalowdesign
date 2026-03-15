@@ -68,6 +68,14 @@ const projects = [
     image: "/images/haemonetics-cover.png",
   },
   {
+    title: "TEG Hemostasis Analyzer",
+    description:
+      "Designing real-time diagnostic interfaces for a medical device that measures blood clotting in high-pressure clinical environments.",
+    tags: ["Healthcare", "Data Visualization", "Medical Devices"],
+    href: "/case-study/teg-hemostasis",
+    image: "/images/haemonetics-hero.png",
+  },
+  {
     title: "Spyder by Datacolor",
     description: "Transforming Spyder from a professional tool to an intuitive experience for all photographers.",
     tags: ["Consumer", "Desktop", "Redesign"],
