@@ -29,6 +29,7 @@ const App = () => (
           <Route path="/case-study/catalog-enrichment" element={<CatalogEnrichment />} />
           <Route path="/case-study/haemonetics" element={<Haemonetics />} />
           <Route path="/case-study/spyder-datacolor" element={<SpyderDatacolor />} />
+          <Route path="/case-study/teg-hemostasis" element={<TegHemostasis />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
