@@ -73,7 +73,7 @@ const projects = [
       "Designing real-time diagnostic interfaces for a medical device that measures blood clotting in high-pressure clinical environments.",
     tags: ["Healthcare", "Data Visualization", "Medical Devices"],
     href: "/case-study/teg-hemostasis",
-    image: "/images/haemonetics-hero.png",
+    image: "/images/teg-hero.png",
   },
   {
     title: "Spyder by Datacolor",
