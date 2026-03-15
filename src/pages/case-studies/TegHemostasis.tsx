@@ -30,29 +30,34 @@ export default function TegHemostasis() {
             "A core challenge was making complex diagnostic information immediately understandable under time-sensitive conditions. I used visual hierarchy, color, typography, and data visualization patterns to help clinicians quickly identify trends, anomalies, and out-of-range values—improving readability and supporting faster, more confident decision-making.",
         },
         {
-          type: "image",
-          src: "/images/teg-detail-view.jpg",
-          alt: "Detail view showing a patient's cardiovascular protocol with real-time clotting data, sample thumbnails, and warning indicators for temperature errors",
+          type: "heading",
+          content: "Sample User Interface Screens",
         },
         {
-          type: "image",
-          src: "/images/teg-thumbnail-view.jpg",
-          alt: "Multi-channel thumbnail view displaying multiple patient samples simultaneously with clotting parameters, status indicators, and error alerts",
-        },
-        {
-          type: "image",
-          src: "/images/teg-protocol-view.jpg",
-          alt: "Protocol management view with active patient list, running samples, and a real-time clotting graph for the selected intra-operative sample",
-        },
-        {
-          type: "image",
-          src: "/images/teg-error-handling.jpg",
-          alt: "Error handling interface showing a temperature error warning with a 'Redo Sample' action, alongside the protocol timeline and clotting visualization",
-        },
-        {
-          type: "image",
-          src: "/images/teg-fullscreen-graph.jpg",
-          alt: "Full-screen clotting graph with real-time TEG curve, color-coded parameter ranges, and detailed measurement values for a single patient sample",
+          type: "image-grid",
+          className: "grid-cols-2 md:grid-cols-3",
+          images: [
+            {
+              src: "/images/teg-detail-view.jpg",
+              alt: "Detail view showing a patient's cardiovascular protocol with real-time clotting data, sample thumbnails, and warning indicators for temperature errors",
+            },
+            {
+              src: "/images/teg-thumbnail-view.jpg",
+              alt: "Multi-channel thumbnail view displaying multiple patient samples simultaneously with clotting parameters, status indicators, and error alerts",
+            },
+            {
+              src: "/images/teg-protocol-view.jpg",
+              alt: "Protocol management view with active patient list, running samples, and a real-time clotting graph for the selected intra-operative sample",
+            },
+            {
+              src: "/images/teg-error-handling.jpg",
+              alt: "Error handling interface showing a temperature error warning with a 'Redo Sample' action, alongside the protocol timeline and clotting visualization",
+            },
+            {
+              src: "/images/teg-fullscreen-graph.jpg",
+              alt: "Full-screen clotting graph with real-time TEG curve, color-coded parameter ranges, and detailed measurement values for a single patient sample",
+            },
+          ],
         },
       ]}
     />
