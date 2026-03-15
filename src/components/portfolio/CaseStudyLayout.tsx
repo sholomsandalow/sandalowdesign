@@ -288,7 +288,7 @@ export default function CaseStudyLayout({
                 );
               case "image-grid":
                 return (
-                  <div key={i} className={`grid grid-cols-1 ${section.gridTemplate ? '' : 'md:grid-cols-2'} gap-6 my-10`} style={section.gridTemplate ? { gridTemplateColumns: section.gridTemplate } : undefined}>
+                  <div key={i} className={`grid ${section.className || `grid-cols-1 ${section.gridTemplate ? '' : 'md:grid-cols-2'}`} gap-6 my-10`} style={section.gridTemplate ? { gridTemplateColumns: section.gridTemplate } : undefined}>
                     {section.images?.map((img, j) => (
                       <figure key={j}>
                         <img
