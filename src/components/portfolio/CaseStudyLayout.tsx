@@ -125,6 +125,38 @@ function ImageCarousel({ images, className }: { images: { src: string; alt: stri
   );
 }
 
+function ImageGrid({ section }: { section: CaseStudySection }) {
+  const [lightbox, setLightbox] = useState<{ src: string; alt: string } | null>(null);
+
+  return (
+    <>
+      {lightbox && (
+        <ImageLightbox src={lightbox.src} alt={lightbox.alt} onClose={() => setLightbox(null)} />
+      )}
+      <div
+        className={`grid ${section.className || `grid-cols-1 ${section.gridTemplate ? '' : 'md:grid-cols-2'}`} gap-6 my-10`}
+        style={section.gridTemplate ? { gridTemplateColumns: section.gridTemplate } : undefined}
+      >
+        {section.images?.map((img, j) => (
+          <figure key={j} className="cursor-pointer" onClick={() => setLightbox(img)}>
+            <img
+              src={img.src}
+              alt={img.alt || ""}
+              className="w-full"
+              loading="lazy"
+            />
+            {img.alt && (
+              <figcaption className="text-xs text-muted-foreground mt-3 text-center italic">
+                {img.alt}
+              </figcaption>
+            )}
+          </figure>
+        ))}
+      </div>
+    </>
+  );
+}
+
 export default function CaseStudyLayout({
   title,
   subtitle,
@@ -287,25 +319,7 @@ export default function CaseStudyLayout({
                   </div>
                 );
               case "image-grid":
-                return (
-                  <div key={i} className={`grid ${section.className || `grid-cols-1 ${section.gridTemplate ? '' : 'md:grid-cols-2'}`} gap-6 my-10`} style={section.gridTemplate ? { gridTemplateColumns: section.gridTemplate } : undefined}>
-                    {section.images?.map((img, j) => (
-                      <figure key={j}>
-                        <img
-                          src={img.src}
-                          alt={img.alt || ""}
-                          className="w-full rounded-lg border border-border"
-                          loading="lazy"
-                        />
-                        {img.alt && (
-                          <figcaption className="text-xs text-muted-foreground mt-3 text-center italic">
-                            {img.alt}
-                          </figcaption>
-                        )}
-                      </figure>
-                    ))}
-                  </div>
-                );
+                return <ImageGrid key={i} section={section} />;
               case "carousel":
                 return <ImageCarousel key={i} images={section.images || []} className={section.className} />;
               default:
