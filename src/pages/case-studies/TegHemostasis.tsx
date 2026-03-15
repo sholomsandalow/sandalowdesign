@@ -5,7 +5,7 @@ export default function TegHemostasis() {
     <CaseStudyLayout
       title="TEG Hemostasis Analyzer"
       subtitle="Designing real-time diagnostic interfaces for a medical device that measures blood clotting strength, speed, and stability in high-pressure clinical environments."
-      heroImage="/images/haemonetics-hero.png"
+      heroImage="/images/teg-hero.png"
       role="Lead UI Designer"
       platform="Desktop Medical Software"
       sections={[
