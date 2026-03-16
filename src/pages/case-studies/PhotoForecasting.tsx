@@ -132,7 +132,6 @@ export default function PhotoForecasting() {
             { src: "/images/photo-screen8.png", alt: "Error handling screen" },
           ],
         },
-        },
         {
           type: "heading",
           content: "Impact & Results",
