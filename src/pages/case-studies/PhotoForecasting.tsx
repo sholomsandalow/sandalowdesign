@@ -78,6 +78,12 @@ export default function PhotoForecasting() {
         },
         {
           type: "image",
+          src: "/images/photo-user-flow.png",
+          alt: "",
+          className: "md:max-w-3xl md:mx-auto [&_img]:border-0 [&_img]:rounded-none",
+        },
+        {
+          type: "image",
           src: "/images/photo-ordering-ui.png",
           alt: "Interface showing the photo supply ordering workflow with forecasted demand, current on-hand inventory, and recommended order quantity. The item on the right needs on-hand inventory verification before order placement",
           className: "md:max-w-2xl md:mx-auto [&_img]:border-0",
