@@ -85,7 +85,7 @@ export default function PhotoForecasting() {
         {
           type: "image",
           src: "/images/photo-ordering-ui.png",
-           alt: "The ordering interface guides associates through verifying on-hand inventory, adjusting quantities, and placing orders—all within a single streamlined flow",
+           alt: "The mandatory on-hand inventory verification flow: associates must confirm or update their current stock before the system calculates the recommended order quantity",
            className: "md:max-w-3xl md:mx-auto [&_img]:border-0",
         },
         {
