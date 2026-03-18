@@ -130,6 +130,24 @@ export default function PhotoForecasting() {
             "We extended the existing myInventory design system with new predictive components, barcode scanning and search interfaces, alert and notification modules, a monthly forecast dashboard, and a smart bulk-submission tool.",
         },
         {
+          type: "heading",
+          content: "Impact & Results",
+        },
+        {
+          type: "text",
+          content:
+            "The AI-powered workflow was initially released to a small set of pilot stores and eventually rolled out chain-wide. The solution reduced downtime caused by cancelled or delayed customer orders by 70%. By shifting stores from reactive, last-minute ordering to proactive monthly planning, the system improved both operational performance and the day-to-day experience of store associates.",
+        },
+        {
+          type: "text",
+          content:
+            "We extended the design system to accommodate the new AI driven workflow (credit goes to JJ Liwanag from my team, who built the original design system).",
+        },
+        {
+          type: "heading",
+          content: "Sample Design Documents",
+        },
+        {
           type: "image-grid",
           className: "grid-cols-2 md:grid-cols-3",
           images: [
@@ -143,20 +161,6 @@ export default function PhotoForecasting() {
             { src: "/images/photo-screen7.png", alt: "Order completion confirmation" },
             { src: "/images/photo-screen8.png", alt: "Error handling screen" },
           ],
-        },
-        {
-          type: "heading",
-          content: "Impact & Results",
-        },
-        {
-          type: "text",
-          content:
-            "The AI-powered workflow was initially released to a small set of pilot stores and eventually rolled out chain-wide. The solution reduced downtime caused by cancelled or delayed customer orders by 70%. By shifting stores from reactive, last-minute ordering to proactive monthly planning, the system improved both operational performance and the day-to-day experience of store associates.",
-        },
-        {
-          type: "text",
-          content:
-            "We extended the design system to accommodate the new AI driven workflow (credit goes to JJ Liwanag from my team, who built the original design system).",
         },
         {
           type: "carousel",
