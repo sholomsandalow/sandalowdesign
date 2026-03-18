@@ -95,6 +95,12 @@ export default function PhotoForecasting() {
         },
         {
           type: "image",
+          src: "/images/photo-user-flow2.png",
+          alt: "",
+          className: "md:max-w-3xl md:mx-auto [&_img]:border-0 [&_img]:rounded-none",
+        },
+        {
+          type: "image",
           src: "/images/photo-barcode-scanning.png",
           alt: "Instead of having to order each item in the sequence determined by the list, store associates can scan an item's barcode to bring it up directly, for easy ordering.",
           className: "md:max-w-2xl md:mx-auto [&_img]:border-0",
