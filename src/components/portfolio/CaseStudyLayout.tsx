@@ -260,9 +260,9 @@ export default function CaseStudyLayout({
                 );
               case "text":
                 return (
-                  <p key={i} className="text-muted-foreground leading-relaxed text-base">
-                    {section.content}
-                  </p>
+                  <p key={i} className="text-muted-foreground leading-relaxed text-base"
+                     dangerouslySetInnerHTML={{ __html: section.content || '' }}
+                  />
                 );
               case "image":
                 return (
