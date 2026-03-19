@@ -80,7 +80,7 @@ export default function PhotoForecasting() {
           type: "image",
           src: "/images/photo-user-flow.png",
           alt: "",
-          className: "md:max-w-3xl md:mx-auto [&_img]:border-0 [&_img]:rounded-none",
+          className: "md:max-w-2xl md:mx-auto [&_img]:border-0 [&_img]:rounded-none",
         },
         {
           type: "image",
