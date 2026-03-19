@@ -130,7 +130,7 @@ export default function PhotoForecasting() {
         {
           type: "text",
           content:
-            "The AI-powered workflow was initially released to a small set of pilot stores and eventually rolled out chain-wide. The solution reduced downtime caused by cancelled or delayed customer orders by 70%. By shifting stores from reactive, last-minute ordering to proactive monthly planning, the system improved both operational performance and the day-to-day experience of store associates.",
+            "The AI-powered workflow was initially released to a small set of pilot stores and eventually rolled out chain-wide. The solution <strong>reduced downtime caused by cancelled or delayed customer orders by 70%</strong>. By shifting stores from reactive, last-minute ordering to proactive monthly planning, the system improved both operational performance and the day-to-day experience of store associates.",
         },
         {
           type: "text",
