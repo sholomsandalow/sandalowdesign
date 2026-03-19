@@ -85,19 +85,13 @@ export default function PhotoForecasting() {
         {
           type: "image",
           src: "/images/photo-ordering-ui.png",
-           alt: "The mandatory on-hand inventory verification flow: associates must confirm or update their current stock before the system calculates the recommended order quantity",
-           className: "md:max-w-3xl md:mx-auto [&_img]:border-0",
+          alt: "The mandatory on-hand inventory verification flow: associates must confirm or update their current stock before the system calculates the recommended order quantity",
+          className: "md:max-w-3xl md:mx-auto [&_img]:border-0",
         },
         {
           type: "text",
           content:
             "We also had to determine whether the ordering workflow should be rigid or flexible. Initially, we considered requiring users to work through the list sequentially, verifying forecasts and adding items one by one. However, after observing photo storage rooms and the process associates used to locate materials, we realized that a rigid workflow would slow them down. The more efficient approach was to allow associates to locate materials in whatever order was most convenient for them—something that varied significantly by store and by team member. Once they found an item, they could simply scan the barcode to bring up the forecasted demand and add it to the order.",
-        },
-        {
-          type: "image",
-          src: "/images/photo-user-flow2.png",
-          alt: "",
-          className: "md:max-w-3xl md:mx-auto [&_img]:border-0 [&_img]:rounded-none",
         },
         {
           type: "image",
