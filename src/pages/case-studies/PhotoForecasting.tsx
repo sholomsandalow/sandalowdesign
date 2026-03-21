@@ -18,12 +18,7 @@ export default function PhotoForecasting() {
         {
           type: "text",
           content:
-            "Historically, Walgreens store associates managed photo supplies (paper, posterboard, ink, etc.) reactively, placing orders only after stock ran out—often leading to cancellations and customer frustration.",
-        },
-        {
-          type: "text",
-          content:
-            "To address this, the team developed an AI-powered forecasting system that predicted supply demand based on historic order volume. Each month, stores would receive recommended order quantities through myInventory, the handheld software used to manage inventory and fulfill online orders.",
+            "Historically, Walgreens store associates managed photo supplies (paper, posterboard, ink, etc.) reactively, placing orders only after stock ran out—often leading to cancellations and customer frustration.  To address this, the team developed an AI-powered forecasting system that predicted how much inventory each store needed to order based on historical order volume, then delivered recommended order quantities directly to store handheld devices.",
         },
         {
           type: "text",
