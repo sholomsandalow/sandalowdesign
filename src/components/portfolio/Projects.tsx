@@ -27,13 +27,21 @@ function useInView(threshold = 0.1) {
 
 const projects = [
   {
+    title: "AI-Powered Photo Supply Forecasting",
+    description:
+      "AI-driven forecasting workflow that transformed photo inventory management, reducing photo downtime by 70%.",
+    tags: ["AI/ML", "Mobile", "Inventory"],
+    href: "/case-study/photo-forecasting",
+    image: "/images/photo-hero.png",
+    featured: true,
+  },
+  {
     title: "Streamlined Checkout",
     description:
       "Optimizing the checkout experience on Walgreens.com and the Walgreens App to increase conversion rates and reduce cart abandonment.",
     tags: ["E-Commerce", "Conversion", "Mobile"],
     href: "/case-study/streamlined-checkout",
     image: caseCheckout,
-    featured: true,
   },
   {
     title: "Shopping Experience Modernization",
@@ -42,14 +50,6 @@ const projects = [
     tags: ["UX Strategy", "Redesign", "Analytics"],
     href: "/case-study/shopping-modernization",
     image: "/images/shopping-hero.png",
-  },
-  {
-    title: "AI-Powered Photo Supply Forecasting",
-    description:
-      "AI-driven forecasting workflow that transformed photo inventory management, reducing photo downtime by 70%.",
-    tags: ["AI/ML", "Mobile", "Inventory"],
-    href: "/case-study/photo-forecasting",
-    image: "/images/photo-hero.png",
   },
   {
     title: "Catalog Enrichment Platform",
