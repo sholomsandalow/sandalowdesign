@@ -49,7 +49,7 @@ export default function Contact() {
                 <p className="text-sm">Chicago, IL</p>
               </div>
             </div>
-            <div className="flex items-start gap-4">
+            {/* <div className="flex items-start gap-4">
               <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
                 <Linkedin size={16} className="text-primary" />
               </div>
@@ -59,7 +59,7 @@ export default function Contact() {
                   linkedin.com/in/sandalow
                 </a>
               </div>
-            </div>
+            </div> */}
           </div>
 
           {/* Form */}
