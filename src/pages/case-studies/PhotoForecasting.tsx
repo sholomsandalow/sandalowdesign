@@ -111,7 +111,7 @@ export default function PhotoForecasting() {
         {
           type: "text",
           content:
-            "The interface was designed to present the right amount of information at the right time—allowing associates to move quickly through a repetitive task while also enabling them to correct inaccuracies in the underlying inventory data that affected the forecast.",
+            "The interface was designed to deliver clear, glanceable, and actionable views—presenting the right amount of information at the right time, allowing associates to move quickly through a repetitive task while also enabling them to correct inaccuracies in the underlying inventory data that affected the forecast.",
         },
         {
           type: "text",
