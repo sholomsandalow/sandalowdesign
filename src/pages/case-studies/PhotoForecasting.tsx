@@ -137,6 +137,12 @@ export default function PhotoForecasting() {
           content: "Sample Design Documents",
         },
         {
+          type: "image",
+          src: "/images/photo-user-flow-happy-path.png",
+          alt: "Smart Photo Ordering — Happy Path User Flow",
+          className: "[&_img]:border-0 [&_img]:rounded-none",
+        },
+        {
           type: "image-grid",
           className: "grid-cols-2 md:grid-cols-3",
           images: [
