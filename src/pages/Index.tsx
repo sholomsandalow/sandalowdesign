@@ -17,6 +17,7 @@ const Index = () => {
         <Skills />
         <Contact />
       </main>
+      <Footer />
     </div>
   );
 };
