@@ -124,6 +124,7 @@ export default function Skills() {
                 </ul>
               </div>
             ))}
+            {resumeLink}
           </div>
 
           {/* Tools */}
