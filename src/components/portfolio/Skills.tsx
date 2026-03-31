@@ -58,6 +58,17 @@ const experience = [
   },
 ];
 
+const resumeLink = (
+  <a
+    href="/Resume_Sandalow.pdf"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="inline-flex items-center gap-2 mt-4 text-sm font-medium text-primary hover:text-primary/80 transition-colors underline underline-offset-4"
+  >
+    View Full Resume (PDF)
+  </a>
+);
+
 const tools = [
   "Adobe XD", "Sketch", "Figma", "Miro", "Axure", "Jira", "ADO", "GitHub",
   "HTML/CSS/JS", "Gen AI", "Analytics", "User-Centered Design", "Wireframing",

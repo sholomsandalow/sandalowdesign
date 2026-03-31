@@ -42,12 +42,22 @@ export default function Navbar() {
             </li>
           ))}
         </ul>
-        <a
-          href="#contact"
-          className="hidden md:inline-flex items-center px-4 py-2 text-sm font-medium rounded-md bg-primary text-primary-foreground hover:opacity-90 transition-opacity"
-        >
-          Get in Touch
-        </a>
+        <div className="hidden md:flex items-center gap-4">
+          <a
+            href="/Resume_Sandalow.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors duration-200 tracking-wide"
+          >
+            Resume
+          </a>
+          <a
+            href="#contact"
+            className="inline-flex items-center px-4 py-2 text-sm font-medium rounded-md bg-primary text-primary-foreground hover:opacity-90 transition-opacity"
+          >
+            Get in Touch
+          </a>
+        </div>
         <button
           className="md:hidden text-foreground"
           onClick={() => setMobileOpen(!mobileOpen)}
