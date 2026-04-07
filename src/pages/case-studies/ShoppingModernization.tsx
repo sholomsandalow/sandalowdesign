@@ -106,6 +106,11 @@ export default function ShoppingModernization() {
         },
         {
           type: "image",
+          src: "/images/PLP_Evolution.png",
+          alt: "Product listing page evolution: from a cluttered single-item view to a high-density grid with large images, prices, and add-to-cart buttons visible per screen",
+        },
+        {
+          type: "image",
           src: "/images/shopping-solution1.png",
           alt: "Redesigned product details page",
         },
