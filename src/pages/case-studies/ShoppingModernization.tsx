@@ -111,6 +111,11 @@ export default function ShoppingModernization() {
         },
         {
           type: "image",
+          src: "/images/FF_Overlay_Evolution.png",
+          alt: "Fulfillment method selection evolution: from a cluttered, fragmented layout to a simplified, streamlined interface enabling faster selection and add to cart",
+        },
+        {
+          type: "image",
           src: "/images/shopping-solution1.png",
           alt: "Redesigned product details page",
         },
