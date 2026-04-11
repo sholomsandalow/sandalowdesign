@@ -58,6 +58,8 @@ interface CaseStudyLayoutProps {
   platform?: string;
   timeline?: string;
   impact?: string;
+  jumpToLabel?: string;
+  jumpToAnchor?: string;
   sections: CaseStudySection[];
 }
 
