@@ -12,6 +12,11 @@ export default function PhotoForecasting() {
       impact="70% reduction in downtime caused by cancelled or delayed orders"
       sections={[
         {
+          type: "callout",
+          content:
+            '<strong class="text-foreground text-lg font-display">TL;DR</strong><br class="mb-2" />I led end-to-end UX for an AI-powered photo forecasting system that reduced photo downtime at Walgreens stores by <strong>70%</strong>. <a href="#sample-design-documents" class="text-primary hover:underline font-medium">See the work →</a>',
+        },
+        {
           type: "heading",
           content: "Overview",
         },
