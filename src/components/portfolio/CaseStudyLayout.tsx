@@ -169,6 +169,8 @@ export default function CaseStudyLayout({
   platform,
   timeline,
   impact,
+  jumpToLabel,
+  jumpToAnchor,
   sections,
 }: CaseStudyLayoutProps) {
   useEffect(() => {
