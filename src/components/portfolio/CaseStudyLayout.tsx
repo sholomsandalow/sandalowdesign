@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { useEffect, useState, useCallback } from "react";
 
 interface CaseStudySection {
-  type: "text" | "image" | "heading" | "subheading" | "caption" | "stats" | "image-grid" | "image-text" | "carousel";
+  type: "text" | "image" | "heading" | "subheading" | "caption" | "stats" | "image-grid" | "image-text" | "carousel" | "callout";
   className?: string;
   content?: string;
   src?: string;
