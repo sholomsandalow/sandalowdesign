@@ -140,6 +140,7 @@ export default function PhotoForecasting() {
         {
           type: "heading",
           content: "Sample Design Documents",
+          anchorId: "sample-design-documents",
         },
         {
           type: "image",
