@@ -3,8 +3,9 @@ import { Link } from "react-router-dom";
 import { useEffect, useState, useCallback } from "react";
 
 interface CaseStudySection {
-  type: "text" | "image" | "heading" | "subheading" | "caption" | "stats" | "image-grid" | "image-text" | "carousel";
+  type: "text" | "image" | "heading" | "subheading" | "caption" | "stats" | "image-grid" | "image-text" | "carousel" | "callout";
   className?: string;
+  anchorId?: string;
   content?: string;
   src?: string;
   alt?: string;
@@ -248,7 +249,7 @@ export default function CaseStudyLayout({
             switch (section.type) {
               case "heading":
                 return (
-                  <h2 key={i} className="font-display text-3xl md:text-4xl mt-12 mb-2 text-primary">
+                  <h2 key={i} id={section.anchorId} className="font-display text-3xl md:text-4xl mt-12 mb-2 text-primary">
                     {section.content}
                   </h2>
                 );
@@ -285,6 +286,15 @@ export default function CaseStudyLayout({
                   <p key={i} className="text-sm text-muted-foreground italic">
                     {section.content}
                   </p>
+                );
+              case "callout":
+                return (
+                  <div key={i} className={`bg-muted/40 border border-border rounded-xl px-8 py-8 my-4 ${section.className || ''}`}>
+                    <p
+                      className="text-muted-foreground leading-relaxed text-base"
+                      dangerouslySetInnerHTML={{ __html: section.content || '' }}
+                    />
+                  </div>
                 );
               case "stats":
                 return (
