@@ -4,18 +4,15 @@ export default function PhotoForecasting() {
   return (
     <CaseStudyLayout
       title="AI-Powered Photo Supply Forecasting"
-      subtitle="Transitioning from a manual, 'run-to-fail' ordering model to a proactive, AI-driven workflow that forecasts demand 30 days in advance."
+      subtitle="I led end-to-end UX for an AI-powered photo forecasting system that reduced photo downtime at Walgreens stores by 70%."
       heroImage="/images/photo-hero.png"
       role="UX Design Manager"
       team="1 Product Designer, 1 Copywriter"
       timeline="4 weeks (Two 2-week sprints)"
       impact="70% reduction in downtime caused by cancelled or delayed orders"
+      jumpToLabel="Jump to designs ↓"
+      jumpToAnchor="sample-design-documents"
       sections={[
-        {
-          type: "callout",
-          content:
-            '<strong class="text-foreground text-lg font-display">TL;DR</strong><br class="mb-2" />I led end-to-end UX for an AI-powered photo forecasting system that reduced photo downtime at Walgreens stores by <strong>70%</strong>. <a href="#sample-design-documents" class="text-primary hover:underline font-medium">See the work →</a>',
-        },
         {
           type: "heading",
           content: "Overview",
