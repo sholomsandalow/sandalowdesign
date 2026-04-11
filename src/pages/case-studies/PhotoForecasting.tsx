@@ -30,15 +30,6 @@ export default function PhotoForecasting() {
           content:
             "The team aimed to launch quickly to a small set of pilot stores to begin training the AI model and test the workflow before a chain-wide rollout ahead of the holiday season—when photo printing demand is highest and order cancellations have the greatest impact on revenue and customer satisfaction. <strong>My design team was given a tight timeline of two two-week sprints.</strong>",
         },
-        {
-          type: "stats",
-          items: [
-            { value: "70%", label: "Reduction in downtime" },
-            { value: "30 days", label: "Forecast window" },
-            { value: "4 weeks", label: "Sprint timeline" },
-          ],
-        },
-        {
           type: "heading",
           content: "Discovery & Research",
         },
