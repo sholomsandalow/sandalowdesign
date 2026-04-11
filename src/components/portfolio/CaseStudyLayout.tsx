@@ -211,9 +211,17 @@ export default function CaseStudyLayout({
         <h1 className="font-display text-4xl md:text-5xl lg:text-6xl leading-tight mb-4">
           {title}
         </h1>
-        <p className="text-xl text-muted-foreground leading-relaxed mb-10">
+        <p className="text-xl text-muted-foreground leading-relaxed mb-4">
           {subtitle}
         </p>
+        {jumpToLabel && jumpToAnchor && (
+          <a
+            href={`#${jumpToAnchor}`}
+            className="inline-block text-sm text-primary hover:underline font-medium mb-10"
+          >
+            {jumpToLabel}
+          </a>
+        )}
 
         {/* Meta */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-6 py-8 border-y border-border mb-12">
