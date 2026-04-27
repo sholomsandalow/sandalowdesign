@@ -5,11 +5,17 @@ export default function Contact() {
   const [form, setForm] = useState({ name: "", email: "", message: "" });
   const [sent, setSent] = useState(false);
 
+  const RECIPIENT = "sholomsandalow@gmail.com";
+
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    const subject = encodeURIComponent(`Portfolio inquiry from ${form.name}`);
+    const body = encodeURIComponent(
+      `Name: ${form.name}\nEmail: ${form.email}\n\n${form.message}`
+    );
+    window.location.href = `mailto:${RECIPIENT}?subject=${subject}&body=${body}`;
     setSent(true);
     setTimeout(() => setSent(false), 3000);
-    setForm({ name: "", email: "", message: "" });
   };
 
   return (
@@ -106,7 +112,7 @@ export default function Contact() {
               type="submit"
               className="w-full flex items-center justify-center gap-2 py-3 rounded-md bg-primary text-primary-foreground font-medium hover:opacity-90 active:scale-[0.98] transition-all glow-accent"
             >
-              {sent ? "Message Sent! ✓" : (
+              {sent ? "Opening your email app... ✓" : (
                 <>
                   <Send size={15} />
                   Send Message
