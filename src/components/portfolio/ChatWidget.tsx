@@ -5,7 +5,13 @@ import { MessageCircle, X, Send } from "lucide-react";
 
 type Msg = { role: "user" | "assistant"; content: string };
 const URL = `${import.meta.env.VITE_SUPABASE_URL}/functions/v1/portfolio-chat`;
-const SUGGESTIONS = ["What did Sholom do at Walgreens?", "Does he have medical device experience?", "Show me his AI work"];
+const SUGGESTIONS = ["What did you do at Walgreens?", "Do you have medical device experience?", "Show me your AI work"];
+const MARK = "<<<SUGGESTIONS>>>";
+function splitReply(c: string) {
+  const i = c.indexOf(MARK);
+  if (i < 0) { const p = c.lastIndexOf("<<<"); return { text: p >= 0 && MARK.startsWith(c.slice(p)) ? c.slice(0, p) : c, suggestions: [] as string[] }; }
+  return { text: c.slice(0, i).trim(), suggestions: c.slice(i + MARK.length).split("\n").map((l) => l.replace(/^[-*\d.\s]+/, "").trim()).filter(Boolean).slice(0, 3) };
+}
 
 export default function ChatWidget() {
   const [open, setOpen] = useState(false);
@@ -29,7 +35,7 @@ export default function ChatWidget() {
       const res = await fetch(URL, {
         method: "POST",
         headers: { "Content-Type": "application/json", apikey: import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY },
-        body: JSON.stringify({ messages: history.slice(-20) }),
+        body: JSON.stringify({ messages: history.slice(-20).map((m) => ({ role: m.role, content: m.role === "assistant" ? splitReply(m.content).text || "…" : m.content })) }),
       });
       if (!res.ok || !res.body) throw new Error();
       const reader = res.body.getReader();
@@ -63,33 +69,40 @@ export default function ChatWidget() {
         <div role="dialog" aria-label="Portfolio assistant" className="fixed bottom-24 right-4 sm:right-6 z-50 w-[calc(100vw-2rem)] sm:w-96 h-[32rem] max-h-[calc(100vh-8rem)] flex flex-col bg-background border border-border shadow-xl rounded-lg overflow-hidden">
           <div className="flex items-center justify-between px-4 py-3 border-b border-border">
             <div>
-              <p className="font-display text-lg leading-tight">Ask about Sholom's work</p>
-              <p className="text-xs text-muted-foreground/70">Answers from his resume & case studies</p>
+              <p className="font-display text-lg leading-tight">Ask me about my work</p>
+              <p className="text-xs text-muted-foreground/70">Answers from my resume & case studies</p>
             </div>
             <button onClick={() => setOpen(false)} aria-label="Close chat" className="p-1 hover:text-primary"><X size={18} /></button>
           </div>
           <div className="flex-1 overflow-y-auto px-4 py-4 space-y-3 text-sm">
             {messages.length === 0 && (
               <div className="space-y-2">
-                <p className="text-muted-foreground/80">Hi! Ask me about Sholom's experience, skills or projects.</p>
+                <p className="text-muted-foreground/80">Hi, I'm Sholom! Ask me about my experience, skills or projects.</p>
                 {SUGGESTIONS.map((s) => (
                   <button key={s} onClick={() => send(s)} className="block text-left w-full px-3 py-2 rounded-md border border-border hover:border-primary hover:text-primary transition-colors">{s}</button>
                 ))}
               </div>
             )}
-            {messages.map((m, i) => (
+            {messages.map((m, i) => { const r = splitReply(m.content); const last = i === messages.length - 1; return (
               <div key={i} className={m.role === "user" ? "flex justify-end" : ""}>
                 <div className={m.role === "user" ? "bg-primary text-primary-foreground px-3 py-2 rounded-lg max-w-[85%]" : "prose prose-sm max-w-none prose-a:text-primary"}>
-                  {m.role === "user" ? m.content : m.content ? (
+                  {m.role === "user" ? m.content : r.text ? (
                     <ReactMarkdown components={{
                       a: ({ href = "", children }) => href.startsWith("/")
                         ? <Link to={href} onClick={() => setOpen(false)}>{children}</Link>
                         : <a href={href} target="_blank" rel="noopener noreferrer">{children}</a>,
-                    }}>{m.content}</ReactMarkdown>
+                    }}>{r.text}</ReactMarkdown>
                   ) : <span className="text-muted-foreground/60 animate-pulse">Thinking…</span>}
                 </div>
+                {m.role === "assistant" && last && !loading && r.suggestions.length > 0 && (
+                  <div className="mt-3 space-y-2">
+                    {r.suggestions.map((s) => (
+                      <button key={s} onClick={() => send(s)} className="block text-left w-full px-3 py-2 rounded-md border border-border hover:border-primary hover:text-primary transition-colors">{s}</button>
+                    ))}
+                  </div>
+                )}
               </div>
-            ))}
+            ); })}
             <div ref={endRef} />
           </div>
           <form onSubmit={(e) => { e.preventDefault(); send(input); }} className="flex gap-2 p-3 border-t border-border">
