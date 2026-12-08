@@ -66,15 +66,15 @@ export default function ChatWidget() {
   return (
     <>
       {open && (
-        <div role="dialog" aria-label="Portfolio assistant" className="fixed bottom-24 right-4 sm:right-6 z-50 w-[calc(100vw-2rem)] sm:w-96 h-[32rem] max-h-[calc(100vh-8rem)] flex flex-col bg-background border border-border shadow-xl rounded-lg overflow-hidden">
-          <div className="flex items-center justify-between px-4 py-3 border-b border-border">
+        <div role="dialog" aria-label="Portfolio assistant" className="fixed inset-y-0 right-0 z-50 w-full sm:w-[440px] h-dvh flex flex-col bg-background border-l border-border shadow-xl overflow-hidden">
+          <div className="flex shrink-0 items-center justify-between px-4 py-3 border-b border-border">
             <div>
               <p className="font-display text-lg leading-tight">Ask me about my work</p>
               <p className="text-xs text-muted-foreground/70">Answers from my resume & case studies</p>
             </div>
             <button onClick={() => setOpen(false)} aria-label="Close chat" className="p-1 hover:text-primary"><X size={18} /></button>
           </div>
-          <div className="flex-1 overflow-y-auto px-4 py-4 space-y-3 text-sm">
+          <div className="flex-1 min-h-0 overflow-y-auto px-4 py-4 space-y-3 text-sm">
             {messages.length === 0 && (
               <div className="space-y-2">
                 <p className="text-muted-foreground/80">Hi, I'm Sholom! Ask me about my experience, skills or projects.</p>
@@ -105,15 +105,17 @@ export default function ChatWidget() {
             ); })}
             <div ref={endRef} />
           </div>
-          <form onSubmit={(e) => { e.preventDefault(); send(input); }} className="flex gap-2 p-3 border-t border-border">
-            <input value={input} onChange={(e) => setInput(e.target.value)} maxLength={2000} placeholder="Ask a question…" aria-label="Your question" className="flex-1 px-3 py-2 text-sm border border-input rounded-md bg-background focus:outline-none focus:ring-1 focus:ring-ring" />
-            <button type="submit" disabled={loading || !input.trim()} aria-label="Send" className="px-3 rounded-md bg-primary text-primary-foreground disabled:opacity-50"><Send size={16} /></button>
+          <form onSubmit={(e) => { e.preventDefault(); send(input); }} className="flex shrink-0 items-end gap-2 p-3 border-t border-border pb-[max(0.75rem,env(safe-area-inset-bottom))]">
+            <textarea value={input} onChange={(e) => setInput(e.target.value)} rows={6} maxLength={2000} placeholder="Ask a question…" aria-label="Your question" className="flex-1 min-w-0 min-h-[132px] resize-none px-3 py-2 text-sm border border-input rounded-md bg-background focus:outline-none focus:ring-1 focus:ring-ring" />
+            <button type="submit" disabled={loading || !input.trim()} aria-label="Send" className="h-10 px-3 rounded-md bg-primary text-primary-foreground disabled:opacity-50"><Send size={16} /></button>
           </form>
         </div>
       )}
-      <button onClick={() => setOpen((o) => !o)} aria-label={open ? "Close chat" : "Open chat"} className="fixed bottom-6 right-4 sm:right-6 z-50 w-14 h-14 rounded-full bg-primary text-primary-foreground shadow-lg flex items-center justify-center hover:opacity-90 transition-opacity">
-        {open ? <X size={22} /> : <MessageCircle size={22} />}
-      </button>
+      {!open && (
+        <button onClick={() => setOpen(true)} aria-label="Open chat" className="fixed bottom-6 right-4 sm:right-6 z-50 w-14 h-14 rounded-full bg-primary text-primary-foreground shadow-lg flex items-center justify-center hover:opacity-90 transition-opacity">
+          <MessageCircle size={22} />
+        </button>
+      )}
     </>
   );
 }
