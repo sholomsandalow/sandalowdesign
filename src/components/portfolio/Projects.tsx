@@ -93,7 +93,7 @@ export default function Projects() {
         <div className="mb-14">
           <p className="text-primary text-xs font-medium tracking-[0.2em] uppercase mb-4">Selected Work</p>
           <h2 className="font-display text-4xl md:text-5xl">
-            Case <span className="italic text-gradient-accent">Studies.</span>
+            Case <span className="text-gradient-accent">Studies.</span>
           </h2>
           <p className="text-muted-foreground mt-4 max-w-lg">
             Explore these projects to see how I translate complex problems into intuitive, beautiful experiences.

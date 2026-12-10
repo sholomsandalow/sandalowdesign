@@ -12,7 +12,7 @@ export default function Contact() {
           </p>
           <h2 className="font-display text-4xl md:text-5xl mb-4">
             Let's work{" "}
-            <span className="italic text-gradient-accent">together.</span>
+            <span className="text-gradient-accent">together.</span>
           </h2>
           <p className="text-muted-foreground max-w-md mx-auto">
             Have a project in mind or looking for a design leader? I'd love to hear from you.

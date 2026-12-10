@@ -35,7 +35,7 @@ export default function About() {
             </p>
             <h2 className="font-display text-4xl md:text-5xl mb-6 leading-tight">
               Design leader building{" "}
-              <span className="italic text-gradient-accent">human-centered experiences.</span>
+              <span className="text-gradient-accent">human-centered experiences.</span>
             </h2>
             <div className="space-y-4 text-muted-foreground leading-relaxed">
               <p>

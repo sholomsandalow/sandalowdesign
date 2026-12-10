@@ -91,7 +91,7 @@ export default function Skills() {
           </p>
           <h2 className="font-display text-4xl md:text-5xl">
             Experience &{" "}
-            <span className="italic text-gradient-accent">Tools.</span>
+            <span className="text-gradient-accent">Tools.</span>
           </h2>
         </div>
 

@@ -26,7 +26,7 @@ export default function Hero() {
           style={{ animationDelay: "0.25s", animationFillMode: "forwards" }}
         >
           Sholom{" "}
-          <span className="italic text-gradient-accent">Sandalow</span>
+          <span className="text-gradient-accent">Sandalow</span>
         </h1>
 
         <p
