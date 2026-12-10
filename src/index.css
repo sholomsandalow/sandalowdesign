@@ -71,7 +71,9 @@
     --tracking-normal: 0em;
     --spacing: 0.25rem;
   }
-  .dark {
+@media (prefers-color-scheme: dark)
+{
+  :root {
     --background: 0 0% 9%;
     --foreground: 0 0% 98%;
     --card: 0 0% 14%;
