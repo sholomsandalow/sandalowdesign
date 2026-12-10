@@ -16,8 +16,10 @@ export default {
   	extend: {
   		fontFamily: {
   			display: [
-  				'Instrument Serif',
-  				'serif'
+  				'DM Sans',
+  				'ui-sans-serif',
+  				'system-ui',
+  				'sans-serif'
   			],
   			sans: [
   				'Lato',
@@ -33,13 +35,10 @@ export default {
   				'sans-serif'
   			],
   			serif: [
-  				'EB Garamond',
-  				'ui-serif',
-  				'Georgia',
-  				'Cambria',
-  				'Times New Roman',
-  				'Times',
-  				'serif'
+  				'DM Sans',
+  				'ui-sans-serif',
+  				'system-ui',
+  				'sans-serif'
   			],
   			mono: [
   				'Fira Code',
@@ -148,4 +147,3 @@ export default {
   },
   plugins: [require("tailwindcss-animate"), require("@tailwindcss/typography")],
 } satisfies Config;
-
