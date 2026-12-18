@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "run_id": "01a289fb-2d19-73be-adc8-85b79554702a",
+  "refreshed_at": "2026-12-18T16:29:37.475162541Z",
+  "nudged_at": "2026-12-18T16:08:44.896Z",
+  "period": "December 11 – December 18, 2026",
+  "window": {
+    "from": "2026-12-11",
+    "to": "2026-12-18",
+    "visits": 25
+  },
+  "reports": [],
+  "steps": [
+    {
+      "id": "share-case-studies-on-linkedin",
+      "lane": "reach",
+      "title": "Share your case studies on LinkedIn",
+      "status": "open",
+      "why": "5 of 25 visits opened a case study.",
+      "problem": "Few hiring teams reach your case studies yet",
+      "cause": "The portfolio has no way yet to show up where hiring teams and recruiters look for design leaders.",
+      "kind": "change",
+      "source": "connector-picks",
+      "connector": "linkedin",
+      "target": {
+        "metric": "Visitors who open a case study each month",
+        "window_days": 30
+      },
+      "cta": "Post your case studies",
+      "change": "Publish a LinkedIn post linking one case study, so hiring teams in your network open your work.",
+      "message": "Connect LinkedIn and publish a post introducing my UX case studies to help hiring teams discover my portfolio.\nOnly 5 of 25 visits opened a case study in the last 7 days. Ask me which case study to lead with and help me write the post before publishing.\nThis is step share-case-studies-on-linkedin in .lovable/north-star/next-steps.json.",
+      "context": "Visits Dec 11–18, 2026: 25 (2 more were declared bots); no visits looked automated. 5 visits opened a case study page; The portfolio is live for everyone at its own domain. Connector: LinkedIn (not linked yet)."
+    },
+    {
+      "id": "redirect-old-portfolio-links",
+      "lane": "polish",
+      "title": "Make old portfolio links open the right page",
+      "status": "open",
+      "why": "3 of 25 visits arrived at an old address and saw the missing page screen.",
+      "problem": "Visitors on older links reach a missing page instead of your work",
+      "cause": "Older addresses for the contact section, a past portfolio page and your resume open \"Oops! Page not found\", so those visitors never see your case studies.",
+      "kind": "change",
+      "source": "user-behavior",
+      "cta": "Fix old portfolio links",
+      "change": "Point old contact, portfolio and resume addresses to current pages, so old links still work.",
+      "message": "Old links to my portfolio open the \"Page not found\" screen: in the last 7 days, visits arrived at /contact, /portfolio-new and /Sandalow_Resume.pdf, one each. Please send /contact to the contact section, /portfolio-new to the home page and /Sandalow_Resume.pdf to my current resume, and make the not-found page point visitors to the case studies.\nThis is step redirect-old-portfolio-links in .lovable/north-star/next-steps.json.",
+      "context": "Visits Dec 11–18, 2026: 25; no visits looked automated. One visit each landed on /contact, /portfolio-new and /Sandalow_Resume.pdf, none with a referrer; the current resume file is /Resume_Sandalow.pdf and the contact section is on the home page. These addresses fall to the catch-all not-found route."
+    },
+    {
+      "id": "describe-portfolio-in-link-previews",
+      "lane": "polish",
+      "title": "Describe your work in search results and link previews",
+      "status": "open",
+      "problem": "People who see a shared link or search result can't tell what you do",
+      "cause": "Every page, each case study included, shows only \"Sholom Sandalow Design\" as its title and description, and previews credit Lovable's social account.",
+      "kind": "change",
+      "source": "code",
+      "cta": "Write page titles and blurbs",
+      "change": "Give the home page and each case study a title and summary, so shared links show your role.",
+      "message": "When my portfolio is shared or found in search, every page shows only \"Sholom Sandalow Design\" as its title and description, and the previews name Lovable as author and social account. Please give the home page a title and description that say I'm a product design leader, give each case study its own title and summary, and remove the Lovable author and social account from the previews.\nThis is step describe-portfolio-in-link-previews in .lovable/north-star/next-steps.json.",
+      "context": "Found in the code: the page head sets title, description, og and twitter text all to \"Sholom Sandalow Design\", author to Lovable and twitter:site to Lovable's account; case study pages set no title of their own. Matters for the LinkedIn post step, whose link preview shows this text."
+    },
+    {
+      "id": "contact-link-after-case-study",
+      "lane": "polish",
+      "title": "Invite readers to get in touch at the end of each case study",
+      "status": "open",
+      "problem": "Hiring teams finishing a case study can't contact you from there",
+      "cause": "Each case study ends with only \"Back to all case studies\", so a reader who wants to talk must go back and scroll to find your email.",
+      "kind": "feature",
+      "source": "code",
+      "cta": "Add Get in Touch to studies",
+      "change": "Add your email button and resume link under each case study, so readers can reach out at once.",
+      "message": "Each case study ends with only \"Back to all case studies\", so hiring teams who like the work have to go back to the home page to find my email. Please add a short closing invite with my email button and resume link at the end of every case study, plus a link to the next case study.\nThis is step contact-link-after-case-study in .lovable/north-star/next-steps.json.",
+      "context": "Found in the code: the shared case study layout ends with a single link back to the home page; the email and resume live only in the home page's contact section and header. 5 of 25 visits Dec 11–18, 2026 opened a case study."
+    }
+  ]
+}
