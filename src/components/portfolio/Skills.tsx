@@ -18,9 +18,19 @@ function useInView(threshold = 0.1) {
 
 const experience = [
   {
+    role: "Senior Product Designer (Contract)",
+    company: "Caterpillar",
+    period: "May 2026 – Present",
+    highlights: [
+      "Redesigned workspace saving to reduce clicks and keep dealer data in view",
+      "Launched dark mode and modernized the Cat Foresight design system",
+      "Championed AI-assisted workflows to streamline repetitive design tasks",
+    ],
+  },
+  {
     role: "Manager, User Experience",
     company: "Walgreens",
-    period: "2018 – Present",
+    period: "Jan 2018 – Feb 2026",
     highlights: [
       "Recruited, hired and mentored UX teams across customer-facing and internal platforms",
       "Owned UI/UX for Same-Day Pickup & Delivery ($120M+ annual revenue)",
