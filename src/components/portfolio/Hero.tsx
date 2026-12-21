@@ -16,7 +16,7 @@ const companyLogos = [
 
 export default function Hero() {
   return (
-    <section className="relative flex flex-col items-center justify-center overflow-hidden">
+    <section className="relative flex flex-col items-center justify-center overflow-hidden pt-32 md:pt-36">
       {/* Subtle grid pattern */}
       <div
         className="absolute inset-0 opacity-[0.03]"
