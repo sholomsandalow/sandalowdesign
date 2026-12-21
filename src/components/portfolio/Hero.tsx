@@ -1,9 +1,9 @@
-import caterpillarLogo from "@/assets/company-logos/Caterpillar-trimmed.png.asset.json";
-import cstLogo from "@/assets/company-logos/CST-trimmed.png.asset.json";
-import geLogo from "@/assets/company-logos/GE-trimmed.png.asset.json";
-import sapientLogo from "@/assets/company-logos/Sapient-trimmed.png.asset.json";
-import targetLogo from "@/assets/company-logos/Target-trimmed.png.asset.json";
-import walgreensLogo from "@/assets/company-logos/Walgreens-trimmed.png.asset.json";
+import caterpillarLogo from "@/assets/company-logos/Caterpillar.png.asset.json";
+import cstLogo from "@/assets/company-logos/CST.png.asset.json";
+import geLogo from "@/assets/company-logos/GE.png.asset.json";
+import sapientLogo from "@/assets/company-logos/Sapient.png.asset.json";
+import targetLogo from "@/assets/company-logos/Target.png.asset.json";
+import walgreensLogo from "@/assets/company-logos/Walgreens.png.asset.json";
 
 const companyLogos = [
   { name: "Caterpillar", image: caterpillarLogo },
@@ -53,11 +53,11 @@ export default function Hero() {
 
         <section aria-label="Company logos" className="grid w-fit mx-auto grid-cols-[repeat(3,auto)] md:grid-cols-[repeat(6,auto)] items-center gap-x-4 gap-y-4 md:gap-x-8 lg:gap-x-10">
           {companyLogos.map(({ name, image }) => (
-            <div key={name} className="flex h-10 items-center justify-center">
+            <div key={name} className="flex h-14 items-center justify-center">
               <img
                 src={image.url}
                 alt={name}
-                className="h-[14px] md:h-6 lg:h-7 w-auto max-w-none object-contain"
+                className="h-7 md:h-12 lg:h-14 w-auto max-w-none object-contain"
               />
             </div>
           ))}
