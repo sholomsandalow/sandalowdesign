@@ -35,16 +35,10 @@
       "id": "redirect-old-portfolio-links",
       "lane": "polish",
       "title": "Make old portfolio links open the right page",
-      "status": "open",
-      "why": "3 of 25 visits arrived at an old address and saw the missing page screen.",
-      "problem": "Visitors on older links reach a missing page instead of your work",
-      "cause": "Older addresses for the contact section, a past portfolio page and your resume open \"Oops! Page not found\", so those visitors never see your case studies.",
+      "status": "done",
+      "date": "2026-12-21",
       "kind": "change",
-      "source": "user-behavior",
-      "cta": "Fix old portfolio links",
-      "change": "Point old contact, portfolio and resume addresses to current pages, so old links still work.",
-      "message": "Old links to my portfolio open the \"Page not found\" screen: in the last 7 days, visits arrived at /contact, /portfolio-new and /Sandalow_Resume.pdf, one each. Please send /contact to the contact section, /portfolio-new to the home page and /Sandalow_Resume.pdf to my current resume, and make the not-found page point visitors to the case studies.\nThis is step redirect-old-portfolio-links in .lovable/north-star/next-steps.json.",
-      "context": "Visits Dec 11–18, 2026: 25; no visits looked automated. One visit each landed on /contact, /portfolio-new and /Sandalow_Resume.pdf, none with a referrer; the current resume file is /Resume_Sandalow.pdf and the contact section is on the home page. These addresses fall to the catch-all not-found route."
+      "source": "user-behavior"
     },
     {
       "id": "describe-portfolio-in-link-previews",

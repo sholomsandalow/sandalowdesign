@@ -2,7 +2,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import Index from "./pages/Index";
 import ChatWidget from "./components/portfolio/ChatWidget";
 import NotFound from "./pages/NotFound";
@@ -24,6 +24,8 @@ const App = () => (
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Index />} />
+          <Route path="/contact" element={<Navigate to="/#contact" replace />} />
+          <Route path="/portfolio-new" element={<Navigate to="/" replace />} />
           <Route path="/case-study/streamlined-checkout" element={<StreamlinedCheckout />} />
           <Route path="/case-study/shopping-modernization" element={<ShoppingModernization />} />
           <Route path="/case-study/photo-forecasting" element={<PhotoForecasting />} />
