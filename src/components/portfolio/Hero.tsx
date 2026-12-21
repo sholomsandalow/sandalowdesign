@@ -26,9 +26,9 @@ export default function Hero() {
           Product Design Leader & UX Strategist
         </p>
 
-        <div className="grid items-start gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-12">
+        <div className="mx-auto flex w-fit max-w-full flex-col items-center gap-8 md:flex-row md:items-start md:gap-[clamp(1.5rem,2.5vw,2.5rem)]">
           <div
-            className="mx-auto w-full max-w-[320px] opacity-0 animate-fade-in sm:max-w-[400px] lg:max-w-[500px]"
+            className="w-[200px] shrink-0 opacity-0 animate-fade-in md:w-[clamp(180px,21vw,250px)]"
             style={{ animationDelay: "0.2s", animationFillMode: "forwards" }}
           >
             <img
@@ -40,10 +40,10 @@ export default function Hero() {
             />
           </div>
 
-          <div className="text-center lg:text-left">
+          <div className="text-center md:w-[clamp(270px,28vw,540px)] md:text-left">
             <h1
               id="hero-heading"
-              className="font-display text-[clamp(3.5rem,8.8vw,7.5rem)] leading-[1.07] tracking-[-0.055em] text-foreground opacity-0 animate-fade-up"
+              className="font-display text-[clamp(2.75rem,5vw,5rem)] leading-[1.07] tracking-[-0.055em] text-foreground opacity-0 animate-fade-up"
               style={{ animationDelay: "0.25s", animationFillMode: "forwards" }}
             >
               <span className="block font-normal">Hi, I’m</span>
@@ -52,7 +52,7 @@ export default function Hero() {
             </h1>
 
             <p
-              className="mx-auto mt-8 max-w-[700px] text-[clamp(1.5rem,3vw,2.5rem)] leading-[1.4] tracking-[-0.025em] text-foreground opacity-0 animate-fade-up lg:mx-0 lg:mt-10"
+              className="mx-auto mt-4 max-w-[420px] text-[clamp(1.0625rem,1.7vw,1.75rem)] leading-[1.45] tracking-[-0.01em] text-foreground opacity-0 animate-fade-up md:mx-0 md:mt-5 md:max-w-none"
               style={{ animationDelay: "0.4s", animationFillMode: "forwards" }}
             >
               I translate complex problems into intuitive, beautiful experiences, from enterprise platforms to consumer
