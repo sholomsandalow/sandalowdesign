@@ -7,11 +7,11 @@ import walgreensLogo from "@/assets/company-logos/Walgreens-trimmed.png.asset.js
 
 const companyLogos = [
   { name: "Caterpillar", image: caterpillarLogo },
-  { name: "Chicago Sun-Times", image: cstLogo },
-  { name: "GE", image: geLogo },
-  { name: "Sapient", image: sapientLogo },
   { name: "Target", image: targetLogo },
   { name: "Walgreens", image: walgreensLogo },
+  { name: "GE", image: geLogo },
+  { name: "Sapient", image: sapientLogo },
+  { name: "Chicago Sun-Times", image: cstLogo },
 ];
 
 export default function Hero() {
@@ -51,7 +51,7 @@ export default function Hero() {
           experiences — from enterprise platforms to consumer products.
         </p>
 
-        <section aria-label="Company logos" className="grid w-fit mx-auto grid-cols-[repeat(3,auto)] md:grid-cols-[repeat(6,auto)] items-center gap-x-4 gap-y-4 md:gap-x-4 lg:gap-x-5">
+        <section aria-label="Company logos" className="grid w-fit mx-auto grid-cols-[repeat(3,auto)] md:grid-cols-[repeat(6,auto)] items-center gap-x-4 gap-y-4 md:gap-x-8 lg:gap-x-10">
           {companyLogos.map(({ name, image }) => (
             <div key={name} className="flex h-10 items-center justify-center">
               <img
