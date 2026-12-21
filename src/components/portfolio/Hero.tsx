@@ -20,7 +20,7 @@ export default function Hero() {
     <section aria-labelledby="hero-heading" className="relative overflow-hidden pt-28 md:pt-32">
       <div className="relative z-10 mx-auto max-w-[1200px] px-6">
         <p
-          className="mx-auto mb-14 max-w-4xl text-center text-[10px] font-medium uppercase leading-relaxed tracking-[0.22em] text-primary opacity-0 animate-fade-up sm:text-xs sm:tracking-[0.3em] md:mb-16"
+          className="mx-auto mb-8 max-w-4xl text-center text-[10px] font-medium uppercase leading-relaxed tracking-[0.22em] text-primary opacity-0 animate-fade-up sm:text-xs sm:tracking-[0.3em]"
           style={{ animationDelay: "0.1s", animationFillMode: "forwards" }}
         >
           Product Design Leader & UX Strategist
