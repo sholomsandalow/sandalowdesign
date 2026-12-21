@@ -1,5 +1,3 @@
-import { ArrowDown } from "lucide-react";
-
 export default function Hero() {
   return (
     <section className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden">
@@ -36,30 +34,6 @@ export default function Hero() {
           Two decades of translating complex problems into intuitive, beautiful
           experiences — from enterprise platforms to consumer products.
         </p>
-
-        <div
-          className="flex flex-col sm:flex-row items-center justify-center gap-4 opacity-0 animate-fade-up"
-          style={{ animationDelay: "0.55s", animationFillMode: "forwards" }}
-        >
-          <a
-            href="#work"
-            className="inline-flex items-center gap-2 px-7 py-3.5 rounded-md bg-primary text-primary-foreground font-medium hover:opacity-90 active:scale-95 transition-all glow-accent"
-          >
-            View Case Studies
-          </a>
-          <a
-            href="#contact"
-            className="inline-flex items-center gap-2 px-7 py-3.5 rounded-md border border-border text-foreground font-medium hover:border-primary/50 hover:bg-card transition-all"
-          >
-            Get In Touch
-          </a>
-        </div>
-      </div>
-
-      {/* Scroll indicator */}
-      <div className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-muted-foreground animate-bounce">
-        <span className="text-xs tracking-widest uppercase">Scroll</span>
-        <ArrowDown size={14} />
       </div>
     </section>
   );
