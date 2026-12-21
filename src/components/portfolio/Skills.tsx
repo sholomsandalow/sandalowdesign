@@ -80,8 +80,9 @@ const resumeLink = (
 );
 
 const tools = [
-  "Adobe XD", "Sketch", "Figma", "Miro", "Axure", "Jira", "ADO", "GitHub",
-  "HTML/CSS/JS", "Gen AI", "Analytics", "User-Centered Design", "Wireframing",
+  "Adobe XD", "Sketch", "Figma", "Figma Make", "Miro", "Axure", "Jira", "ADO",
+  "GitHub", "Claude Code", "VS Code", "Google Antigravity", "Cursor", "HTML/CSS/JS",
+  "React.js", "Gen AI", "Analytics", "User-Centered Design", "Wireframing",
   "Prototyping", "Journey Maps", "Usability Testing", "Information Architecture",
   "Requirements Gathering", "Design Mentoring", "Design Systems", "Digital Strategy",
   "Creative Direction", "Agile/Lean UX", "Mobile Design", "Azure DevOps", "AI",

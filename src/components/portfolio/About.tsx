@@ -74,6 +74,7 @@ export default function About() {
                 {[
                 "Design Leadership",
                 "Design Systems",
+                "AI Driven Design Workflows",
                 "User Research",
                 "UX Strategy",
                 "Product Discovery",
