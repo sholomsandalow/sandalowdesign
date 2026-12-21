@@ -80,14 +80,13 @@ const resumeLink = (
 );
 
 const tools = [
-  "Adobe XD", "Sketch", "Figma", "Figma Make", "Miro", "Axure", "Jira", "ADO",
+  "Figma", "Figma Make", "Miro", "Axure", "Jira", "ADO",
   "GitHub", "Claude Code", "VS Code", "Google Antigravity", "Cursor", "HTML/CSS/JS",
   "React.js", "Gen AI", "Analytics", "User-Centered Design", "Wireframing",
-  "Prototyping", "Journey Maps", "Usability Testing", "Information Architecture",
-  "Requirements Gathering", "Design Mentoring", "Design Systems", "Digital Strategy",
-  "Creative Direction", "Agile/Lean UX", "Mobile Design", "Azure DevOps", "AI",
-  "Web Analytics", "Visual Design", "Accessibility", "Inclusive Design",
-  "Storyboarding", "User Journeys", "Mobile App Design",
+  "Prototyping", "Journey Maps", "Usability Testing", "Requirements Gathering",
+  "Mobile Design", "Azure DevOps", "AI", "Web Analytics", "Visual Design",
+  "Accessibility", "Inclusive Design", "Storyboarding", "User Journeys",
+  "Mobile App Design", "Adobe XD", "Sketch",
 ];
 
 export default function Skills() {
