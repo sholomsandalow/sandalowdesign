@@ -1,3 +1,21 @@
+import caterpillarLogo from "@/assets/company-logos/Caterpillar.png.asset.json";
+import cstLogo from "@/assets/company-logos/CST.png.asset.json";
+import datacolorLogo from "@/assets/company-logos/Datacolor.png.asset.json";
+import geLogo from "@/assets/company-logos/GE.png.asset.json";
+import sapientLogo from "@/assets/company-logos/Sapient.png.asset.json";
+import targetLogo from "@/assets/company-logos/Target.png.asset.json";
+import walgreensLogo from "@/assets/company-logos/Walgreens.png.asset.json";
+
+const companyLogos = [
+  { name: "Caterpillar", image: caterpillarLogo },
+  { name: "Chicago Sun-Times", image: cstLogo },
+  { name: "Datacolor", image: datacolorLogo },
+  { name: "GE", image: geLogo },
+  { name: "Sapient", image: sapientLogo },
+  { name: "Target", image: targetLogo },
+  { name: "Walgreens", image: walgreensLogo },
+];
+
 export default function Hero() {
   return (
     <section className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden">
@@ -34,6 +52,18 @@ export default function Hero() {
           Two decades of translating complex problems into intuitive, beautiful
           experiences — from enterprise platforms to consumer products.
         </p>
+
+        <section aria-label="Company logos" className="grid grid-cols-3 md:grid-cols-7 items-center gap-x-6 gap-y-6 md:gap-x-5">
+          {companyLogos.map(({ name, image }) => (
+            <div key={name} className="flex h-16 items-center justify-center">
+              <img
+                src={image.url}
+                alt={name}
+                className="max-h-14 w-full object-contain"
+              />
+            </div>
+          ))}
+        </section>
       </div>
     </section>
   );
