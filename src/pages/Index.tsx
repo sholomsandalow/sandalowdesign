@@ -22,6 +22,11 @@ const Index = () => {
       <Navbar />
       <main>
         <Hero />
+        <div aria-hidden="true" data-testid="hero-separator" className="mx-auto mt-16 max-w-6xl px-6">
+          <div className="relative h-px bg-gradient-to-r from-transparent via-border to-transparent">
+            <span className="absolute left-1/2 top-0 h-px w-16 -translate-x-1/2 bg-primary" />
+          </div>
+        </div>
         <Projects />
         <About />
         <Skills />

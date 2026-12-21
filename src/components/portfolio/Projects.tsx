@@ -88,7 +88,7 @@ export default function Projects() {
   const { ref, inView } = useInView();
 
   return (
-    <section id="work" className="py-28 px-6">
+    <section id="work" className="pt-16 pb-28 px-6">
       <div className="max-w-6xl mx-auto">
         <div className="mb-14">
           <p className="text-primary text-xs font-medium tracking-[0.2em] uppercase mb-4">Selected Work</p>
