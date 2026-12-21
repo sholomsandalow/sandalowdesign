@@ -51,13 +51,13 @@ export default function Hero() {
           experiences — from enterprise platforms to consumer products.
         </p>
 
-        <section aria-label="Company logos" className="grid grid-cols-3 md:grid-cols-6 items-center gap-x-3 gap-y-6 md:gap-x-5">
+        <section aria-label="Company logos" className="grid w-fit mx-auto grid-cols-[repeat(3,auto)] md:grid-cols-[repeat(6,auto)] items-center gap-x-4 gap-y-4 md:gap-x-4 lg:gap-x-5">
           {companyLogos.map(({ name, image }) => (
-            <div key={name} className="flex h-16 items-center justify-center">
+            <div key={name} className="flex h-10 items-center justify-center">
               <img
                 src={image.url}
                 alt={name}
-                className="h-3 md:h-4 lg:h-[18px] w-auto max-w-none object-contain"
+                className="h-[14px] md:h-6 lg:h-7 w-auto max-w-none object-contain"
               />
             </div>
           ))}
