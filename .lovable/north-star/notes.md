@@ -1,3 +1,4 @@
 # Notes
 
 - 2026-12-21 — The three legacy addresses now reach the contact section, homepage, or current resume, and the missing-page screen links directly to case studies. Browser checks confirmed all three destinations and the case-study link. Baseline evidence: 5 of 25 visits on Dec 11–18 opened a case study, and one visit each reached the three old addresses. Follow up around 2027-01-20 on monthly case-study openings and whether those addresses still produce missing-page visits.
+- 2026-12-21 — Link-preview work is partially built: the site-wide search and social text now describes the design leadership role, Lovable credits are removed, and all seven case studies have distinct browser titles and summaries. Ten browser checks passed. The step stays open because crawlers still receive one shared social preview for every case-study URL; distinct crawler-visible previews require the user's approval to migrate to TanStack Start.

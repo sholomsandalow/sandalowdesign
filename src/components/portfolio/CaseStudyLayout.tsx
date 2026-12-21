@@ -177,6 +177,20 @@ export default function CaseStudyLayout({
     window.scrollTo(0, 0);
   }, []);
 
+  useEffect(() => {
+    const previousTitle = document.title;
+    const descriptionTag = document.querySelector<HTMLMetaElement>('meta[name="description"]');
+    const previousDescription = descriptionTag?.content;
+
+    document.title = `${title} — Sholom Sandalow`;
+    if (descriptionTag) descriptionTag.content = subtitle;
+
+    return () => {
+      document.title = previousTitle;
+      if (descriptionTag && previousDescription) descriptionTag.content = previousDescription;
+    };
+  }, [title, subtitle]);
+
   return (
     <div className="min-h-screen bg-background text-foreground">
       {/* Nav */}

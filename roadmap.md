@@ -7,3 +7,7 @@
 - [x] Restore the old contact and portfolio addresses.
 - [x] Keep the old resume address serving the current PDF.
 - [x] Point the not-found page to case studies and verify every old address.
+- [x] Write a clear site-wide search and social preview without Lovable credits.
+- [x] Give every case study its own browser title and summary.
+- [x] Verify the homepage and all seven case-study metadata settings.
+- [ ] Add distinct crawler-visible social previews for each case study, pending approval to migrate to TanStack Start.
