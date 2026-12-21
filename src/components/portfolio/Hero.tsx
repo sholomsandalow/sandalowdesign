@@ -1,15 +1,13 @@
-import caterpillarLogo from "@/assets/company-logos/Caterpillar.png.asset.json";
-import cstLogo from "@/assets/company-logos/CST.png.asset.json";
-import datacolorLogo from "@/assets/company-logos/Datacolor.png.asset.json";
-import geLogo from "@/assets/company-logos/GE.png.asset.json";
-import sapientLogo from "@/assets/company-logos/Sapient.png.asset.json";
-import targetLogo from "@/assets/company-logos/Target.png.asset.json";
-import walgreensLogo from "@/assets/company-logos/Walgreens.png.asset.json";
+import caterpillarLogo from "@/assets/company-logos/Caterpillar-trimmed.png.asset.json";
+import cstLogo from "@/assets/company-logos/CST-trimmed.png.asset.json";
+import geLogo from "@/assets/company-logos/GE-trimmed.png.asset.json";
+import sapientLogo from "@/assets/company-logos/Sapient-trimmed.png.asset.json";
+import targetLogo from "@/assets/company-logos/Target-trimmed.png.asset.json";
+import walgreensLogo from "@/assets/company-logos/Walgreens-trimmed.png.asset.json";
 
 const companyLogos = [
   { name: "Caterpillar", image: caterpillarLogo },
   { name: "Chicago Sun-Times", image: cstLogo },
-  { name: "Datacolor", image: datacolorLogo },
   { name: "GE", image: geLogo },
   { name: "Sapient", image: sapientLogo },
   { name: "Target", image: targetLogo },
@@ -53,13 +51,13 @@ export default function Hero() {
           experiences — from enterprise platforms to consumer products.
         </p>
 
-        <section aria-label="Company logos" className="grid grid-cols-3 md:grid-cols-7 items-center gap-x-6 gap-y-6 md:gap-x-5">
+        <section aria-label="Company logos" className="grid grid-cols-3 md:grid-cols-6 items-center gap-x-3 gap-y-6 md:gap-x-5">
           {companyLogos.map(({ name, image }) => (
             <div key={name} className="flex h-16 items-center justify-center">
               <img
                 src={image.url}
                 alt={name}
-                className="max-h-14 w-full object-contain"
+                className="h-3 md:h-4 lg:h-[18px] w-auto max-w-none object-contain"
               />
             </div>
           ))}
