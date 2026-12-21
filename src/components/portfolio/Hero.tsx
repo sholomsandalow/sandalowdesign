@@ -57,7 +57,7 @@ export default function Hero() {
               <img
                 src={image.url}
                 alt={name}
-                className="h-7 md:h-12 lg:h-14 w-auto max-w-none object-contain"
+                className="h-[clamp(32px,9vw,48px)] md:h-12 lg:h-14 w-auto max-w-none object-contain"
               />
             </div>
           ))}
