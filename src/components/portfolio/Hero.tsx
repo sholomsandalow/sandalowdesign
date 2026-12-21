@@ -1,3 +1,4 @@
+import headshot from "@/assets/Headshot_portfolio.png.asset.json";
 import caterpillarLogo from "@/assets/company-logos/Caterpillar.png.asset.json";
 import cstLogo from "@/assets/company-logos/CST.png.asset.json";
 import geLogo from "@/assets/company-logos/GE.png.asset.json";
@@ -16,54 +17,60 @@ const companyLogos = [
 
 export default function Hero() {
   return (
-    <section className="relative flex flex-col items-center justify-center overflow-hidden pt-32 md:pt-36">
-      {/* Subtle grid pattern */}
-      <div
-        className="absolute inset-0 opacity-[0.03]"
-        style={{
-          backgroundImage:
-            "linear-gradient(hsl(var(--foreground)) 1px, transparent 1px), linear-gradient(90deg, hsl(var(--foreground)) 1px, transparent 1px)",
-          backgroundSize: "60px 60px",
-        }}
-      />
-
-      {/* Decorative orb */}
-      <div className="absolute top-1/4 left-1/3 w-96 h-96 rounded-full bg-primary/5 blur-3xl pointer-events-none animate-float" />
-
-      {/* Content */}
-      <div className="relative z-10 text-center px-6 max-w-4xl mx-auto">
+    <section aria-labelledby="hero-heading" className="relative overflow-hidden pt-28 md:pt-32">
+      <div className="relative z-10 mx-auto max-w-[1200px] px-6">
         <p
-          className="text-primary text-xs font-medium tracking-[0.3em] uppercase mb-8 opacity-0 animate-fade-up"
+          className="mx-auto mb-14 max-w-4xl text-center text-[10px] font-medium uppercase leading-relaxed tracking-[0.22em] text-primary opacity-0 animate-fade-up sm:text-xs sm:tracking-[0.3em] md:mb-16"
           style={{ animationDelay: "0.1s", animationFillMode: "forwards" }}
         >
           Product Design Leader & UX Strategist
         </p>
 
-        <h1
-          className="font-display text-6xl md:text-8xl lg:text-9xl leading-[0.9] tracking-tight mb-8 opacity-0 animate-fade-up"
-          style={{ animationDelay: "0.25s", animationFillMode: "forwards" }}
-        >
-          Sholom <span className="text-gradient-accent">Sandalow</span>
-        </h1>
+        <div className="grid items-start gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-12">
+          <div
+            className="mx-auto w-full max-w-[320px] opacity-0 animate-fade-in sm:max-w-[400px] lg:max-w-[500px]"
+            style={{ animationDelay: "0.2s", animationFillMode: "forwards" }}
+          >
+            <img
+              src={headshot.url}
+              alt="Sholom Sandalow"
+              width={260}
+              height={262}
+              className="h-auto w-full"
+            />
+          </div>
 
-        <p
-          className="text-muted-foreground text-lg md:text-xl max-w-2xl mx-auto mb-12 leading-relaxed opacity-0 animate-fade-up"
-          style={{ animationDelay: "0.4s", animationFillMode: "forwards" }}
-        >
-          Two decades of translating complex problems into intuitive, beautiful experiences — from enterprise platforms
-          to consumer products.
-        </p>
+          <div className="text-center lg:text-left">
+            <h1
+              id="hero-heading"
+              className="font-display text-[clamp(3.5rem,8.8vw,7.5rem)] leading-[1.07] tracking-[-0.055em] text-foreground opacity-0 animate-fade-up"
+              style={{ animationDelay: "0.25s", animationFillMode: "forwards" }}
+            >
+              <span className="block font-normal">Hi, I’m</span>
+              <span className="block font-bold">Sholom</span>
+              <span className="block font-bold">Sandalow</span>
+            </h1>
+
+            <p
+              className="mx-auto mt-8 max-w-[700px] text-[clamp(1.5rem,3vw,2.5rem)] leading-[1.4] tracking-[-0.025em] text-foreground opacity-0 animate-fade-up lg:mx-0 lg:mt-10"
+              style={{ animationDelay: "0.4s", animationFillMode: "forwards" }}
+            >
+              I translate complex problems into intuitive, beautiful experiences, from enterprise platforms to consumer
+              products.
+            </p>
+          </div>
+        </div>
 
         <section
           aria-label="Company logos"
-          className="grid w-fit mx-auto grid-cols-[repeat(3,auto)] md:grid-cols-[repeat(6,auto)] items-center gap-x-4 gap-y-4 md:gap-x-8 lg:gap-x-10"
+          className="mx-auto mt-16 grid w-fit grid-cols-[repeat(3,auto)] items-center gap-x-4 gap-y-4 md:mt-20 md:grid-cols-[repeat(6,auto)] md:gap-x-8 lg:gap-x-10"
         >
           {companyLogos.map(({ name, image }) => (
             <div key={name} className="flex h-14 items-center justify-center">
               <img
                 src={image.url}
                 alt={name}
-                className="h-[clamp(32px,9vw,48px)] md:h-12 lg:h-14 w-auto max-w-none object-contain"
+                className="h-[clamp(32px,9vw,48px)] w-auto max-w-none object-contain md:h-12 lg:h-14"
               />
             </div>
           ))}
