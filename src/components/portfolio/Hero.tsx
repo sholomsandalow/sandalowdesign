@@ -61,6 +61,17 @@ export default function Hero() {
           </div>
         </div>
 
+        <div className="mx-auto mt-8 max-w-3xl space-y-4 text-base leading-relaxed text-muted-foreground md:mt-10 md:text-lg">
+          <p>
+            Most recently, at Caterpillar, I solved a top dealer pain point, launched dark mode, rebuilt core components
+            for a scalable design system, and introduced AI-assisted workflows.
+          </p>
+          <p>
+            Before that, I led e-commerce UX at Walgreens, including pickup and same-day delivery ($120M+ annually),
+            recognized by Baymard as a top 1% UX performer.
+          </p>
+        </div>
+
         <section
           aria-label="Company logos"
           className="mx-auto mt-16 grid w-fit grid-cols-[repeat(3,auto)] items-center gap-x-4 gap-y-4 md:mt-20 md:grid-cols-[repeat(6,auto)] md:gap-x-8 lg:gap-x-10"
