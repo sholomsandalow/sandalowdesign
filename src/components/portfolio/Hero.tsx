@@ -74,7 +74,7 @@ export default function Hero() {
 
         <section
           aria-label="Company logos"
-          className="mx-auto mt-16 grid w-fit grid-cols-[repeat(3,auto)] items-center gap-x-4 gap-y-4 md:mt-20 md:grid-cols-[repeat(6,auto)] md:gap-x-8 lg:gap-x-10"
+          className="mx-auto mt-8 grid w-fit grid-cols-[repeat(3,auto)] items-center gap-x-4 gap-y-4 md:mt-10 md:grid-cols-[repeat(6,auto)] md:gap-x-8 lg:gap-x-10"
         >
           {companyLogos.map(({ name, image }) => (
             <div key={name} className="flex h-14 items-center justify-center">
