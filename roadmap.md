@@ -1,5 +1,6 @@
 # Current tasks
 
+- [x] Replace both résumé files, update the Walgreens highlight, and verify the refreshed portfolio assistant.
 - [x] Confirm the updated GitHub resume is synced and resume links use it.
 - [x] Add Caterpillar experience with three concise bullets and correct current-employer references.
 - [x] Refresh and deploy the portfolio assistant’s resume knowledge.
