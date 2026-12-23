@@ -32,7 +32,7 @@ const experience = [
     company: "Walgreens",
     period: "Jan 2018 – Feb 2026",
     highlights: [
-      "Redesigned shopping—double-digit growth; 2026 Baymard Top 1% UX Award",
+      "Redesigned shopping: double-digit YoY growth + 2026 Baymard Top 1% UX Award",
       "Recruited, hired and mentored UX teams across customer-facing and internal platforms",
       "Owned UI/UX for Same-Day Pickup & Delivery ($120M+ annual revenue)",
       "Led UI/UX for AI-driven mobile inventory and order fulfillment apps ($42M cost savings)",
