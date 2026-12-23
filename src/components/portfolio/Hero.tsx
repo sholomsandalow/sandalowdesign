@@ -1,4 +1,4 @@
-import headshot from "@/assets/Headshot_portfolio.png.asset.json";
+import headshot from "@/assets/Headshot_portfolio-2.png.asset.json";
 import caterpillarLogo from "@/assets/company-logos/Caterpillar.png.asset.json";
 import cstLogo from "@/assets/company-logos/CST.png.asset.json";
 import geLogo from "@/assets/company-logos/GE.png.asset.json";
