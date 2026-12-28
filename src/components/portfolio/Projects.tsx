@@ -29,7 +29,7 @@ const projects = [
   {
     title: "AI-Powered Photo Supply Forecasting",
     description:
-      "AI-driven forecasting workflow that transformed photo inventory management, reducing photo downtime by 70%.",
+      "Led UX for an AI-powered photo forecasting system that reduced order downtime at Walgreens stores by 70%.",
     tags: ["AI/ML", "Mobile", "Inventory"],
     href: "/case-study/photo-forecasting",
     image: "/images/photo-hero.png",
