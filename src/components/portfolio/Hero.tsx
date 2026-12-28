@@ -26,7 +26,7 @@ export default function Hero() {
           Product Design Leader & UX Strategist
         </p>
 
-        <div className="mx-auto flex w-fit max-w-full flex-col items-center gap-8 md:flex-row md:items-start md:gap-[clamp(1.5rem,2.5vw,2.5rem)]">
+        <div className="mx-auto flex w-full max-w-[600px] flex-col items-center gap-8 md:flex-row md:items-start md:gap-[clamp(1.5rem,2.5vw,2.5rem)]">
           <div
             className="w-[200px] shrink-0 opacity-0 animate-fade-in md:w-[clamp(180px,21vw,250px)]"
             style={{ animationDelay: "0.2s", animationFillMode: "forwards" }}
@@ -34,7 +34,7 @@ export default function Hero() {
             <img src={headshot.url} alt="Sholom Sandalow" width={260} height={262} className="h-auto w-full" />
           </div>
 
-          <div className="text-center md:w-[clamp(270px,28vw,540px)] md:text-left">
+          <div className="text-center md:min-w-0 md:flex-1 md:text-left">
             <h1
               id="hero-heading"
               className="font-display text-[clamp(2.75rem,5vw,3rem)] leading-[1] tracking-[0em] text-foreground opacity-0 animate-fade-up"
