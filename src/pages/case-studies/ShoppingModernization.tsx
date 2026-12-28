@@ -9,7 +9,7 @@ export default function ShoppingModernization() {
       role="Product Design Manager"
       team="3 Product Designers, 1 Copywriter"
       platform="iOS, Android, Web"
-      impact="Contributed to double-digit digital revenue growth over multiple years"
+      impact="Contributed to double-digit digital revenue growth over multiple years, and earned Walgreens a 2026 Baymard Institute UX Award for Top 1% UX performance."
       sections={[
         {
           type: "heading",
