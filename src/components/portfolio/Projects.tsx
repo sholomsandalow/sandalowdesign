@@ -137,8 +137,8 @@ export default function Projects() {
                   ))}
                 </div>
                 <span className="flex items-center gap-1.5 text-xs text-primary font-medium">
-                  <ArrowRight size={13} />
                   View Case Study
+                  <ArrowRight size={13} />
                 </span>
               </div>
             </Link>
