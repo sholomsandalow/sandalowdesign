@@ -15,7 +15,7 @@ export default {
     },
     extend: {
       fontFamily: {
-        display: ["DM Sans", "ui-sans-serif", "system-ui", "sans-serif"],
+        display: ["Inter", "ui-sans-serif", "system-ui", "sans-serif"],
         sans: [
           "Lato",
           "ui-sans-serif",
@@ -29,7 +29,7 @@ export default {
           "Noto Sans",
           "sans-serif",
         ],
-        serif: ["DM Sans", "ui-sans-serif", "system-ui", "sans-serif"],
+        serif: ["Inter", "ui-sans-serif", "system-ui", "sans-serif"],
         mono: [
           "Fira Code",
           "ui-monospace",

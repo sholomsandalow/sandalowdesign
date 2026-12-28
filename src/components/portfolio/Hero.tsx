@@ -43,7 +43,7 @@ export default function Hero() {
           <div className="text-center md:w-[clamp(270px,28vw,540px)] md:text-left">
             <h1
               id="hero-heading"
-              className="font-display text-[clamp(2.75rem,5vw,5rem)] leading-[1.07] tracking-[-0.055em] text-foreground opacity-0 animate-fade-up"
+              className="font-display text-[clamp(2.75rem,5vw,3rem)] leading-[1.07] tracking-[-0.055em] text-foreground opacity-0 animate-fade-up"
               style={{ animationDelay: "0.25s", animationFillMode: "forwards" }}
             >
               <span className="block font-normal">Hi, I’m</span>
