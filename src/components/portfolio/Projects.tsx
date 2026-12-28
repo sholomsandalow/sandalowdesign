@@ -36,20 +36,20 @@ const projects = [
     featured: true,
   },
   {
+    title: "Shopping Experience Modernization",
+    description:
+      "Led a redesign of Walgreens' digital shopping experience, contributing to double-digit YoY revenue growth and a 2026 Baymard Top 1% UX ranking.",
+    tags: ["UX Strategy", "Redesign", "Analytics"],
+    href: "/case-study/shopping-modernization",
+    image: "/images/shopping-hero.png",
+  },
+  {
     title: "Streamlined Checkout",
     description:
       "Optimizing the checkout experience on Walgreens.com and the Walgreens App to increase conversion rates and reduce cart abandonment.",
     tags: ["E-Commerce", "Conversion", "Mobile"],
     href: "/case-study/streamlined-checkout",
     image: caseCheckout,
-  },
-  {
-    title: "Shopping Experience Modernization",
-    description:
-      "Enhancing critical and underperforming pages to maximize clarity, efficiency, and conversion throughout the shopping flow.",
-    tags: ["UX Strategy", "Redesign", "Analytics"],
-    href: "/case-study/shopping-modernization",
-    image: "/images/shopping-hero.png",
   },
   {
     title: "Catalog Enrichment Platform",
