@@ -26,7 +26,7 @@ export default function Hero() {
           Product Design Leader & UX Strategist
         </p>
 
-        <div className="mx-auto flex w-fit max-w-[600]] flex-col items-center gap-8 md:flex-row md:items-start md:gap-[clamp(1.5rem,2.5vw,2.5rem)]">
+        <div className="mx-auto flex w-fit max-w-[600] flex-col items-center gap-8 md:flex-row md:items-start md:gap-[clamp(1.5rem,2.5vw,2.5rem)]">
           <div
             className="w-[200px] shrink-0 opacity-0 animate-fade-in md:w-[clamp(180px,21vw,250px)]"
             style={{ animationDelay: "0.2s", animationFillMode: "forwards" }}
