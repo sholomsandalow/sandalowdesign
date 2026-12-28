@@ -136,7 +136,7 @@ export default function Projects() {
                   ))}
                 </div>
                 <span className="flex items-center gap-1.5 text-xs text-primary font-medium">
-                  <Link size={13} />
+                  <ExternalLink size={13} />
                   View Case Study
                 </span>
               </div>
