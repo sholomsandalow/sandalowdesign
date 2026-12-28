@@ -46,9 +46,9 @@ export default function About() {
                 operations, and delivering high-impact digital experiences at enterprise scale.
               </p>
               <p>
-                Most recently at Caterpillar, I designed dealer experiences and improve the Cat Foresight design system.
-                Previously at Walgreens, I led UX for Same-Day Pickup & Delivery ($120M+ annual revenue) and AI-driven
-                inventory management ($42M cost savings).
+                Most recently at Caterpillar, I designed dealer experiences, improved the Cat Foresight design system
+                and led the adoption of AI-assisted design workflows. Previously at Walgreens, I led UX for Same-Day
+                Pickup & Delivery ($120M+ annual revenue) and AI-driven inventory management ($42M cost savings).
               </p>
             </div>
 
