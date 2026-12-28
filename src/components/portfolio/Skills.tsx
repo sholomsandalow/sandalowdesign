@@ -7,8 +7,13 @@ function useInView(threshold = 0.1) {
     const el = ref.current;
     if (!el) return;
     const obs = new IntersectionObserver(
-      ([entry]) => { if (entry.isIntersecting) { setInView(true); obs.disconnect(); } },
-      { threshold }
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setInView(true);
+          obs.disconnect();
+        }
+      },
+      { threshold },
     );
     obs.observe(el);
     return () => obs.disconnect();
@@ -20,7 +25,7 @@ const experience = [
   {
     role: "Senior Product Designer (Contract)",
     company: "Caterpillar",
-    period: "May 2026 – Present",
+    period: "May 2026 – Dec 2026",
     highlights: [
       "Redesigned workspace saving to reduce clicks and keep dealer data in view",
       "Launched dark mode and modernized the Cat Foresight design system",
@@ -81,13 +86,39 @@ const resumeLink = (
 );
 
 const tools = [
-  "Figma", "Figma Make", "Miro", "Axure", "Jira", "ADO",
-  "GitHub", "Claude Code", "VS Code", "Google Antigravity", "Cursor", "HTML/CSS/JS",
-  "React.js", "Gen AI", "Analytics", "User-Centered Design", "Wireframing",
-  "Prototyping", "Journey Maps", "Usability Testing", "Requirements Gathering",
-  "Mobile Design", "Azure DevOps", "AI", "Web Analytics", "Visual Design",
-  "Accessibility", "Inclusive Design", "Storyboarding", "User Journeys",
-  "Mobile App Design", "Adobe XD", "Sketch",
+  "Figma",
+  "Figma Make",
+  "Miro",
+  "Axure",
+  "Jira",
+  "ADO",
+  "GitHub",
+  "Claude Code",
+  "VS Code",
+  "Google Antigravity",
+  "Cursor",
+  "HTML/CSS/JS",
+  "React.js",
+  "Gen AI",
+  "Analytics",
+  "User-Centered Design",
+  "Wireframing",
+  "Prototyping",
+  "Journey Maps",
+  "Usability Testing",
+  "Requirements Gathering",
+  "Mobile Design",
+  "Azure DevOps",
+  "AI",
+  "Web Analytics",
+  "Visual Design",
+  "Accessibility",
+  "Inclusive Design",
+  "Storyboarding",
+  "User Journeys",
+  "Mobile App Design",
+  "Adobe XD",
+  "Sketch",
 ];
 
 export default function Skills() {
@@ -97,12 +128,9 @@ export default function Skills() {
     <section id="experience" className="py-28 px-6">
       <div className="max-w-6xl mx-auto">
         <div className="mb-14">
-          <p className="text-primary text-xs font-medium tracking-[0.2em] uppercase mb-4">
-            Career
-          </p>
+          <p className="text-primary text-xs font-medium tracking-[0.2em] uppercase mb-4">Career</p>
           <h2 className="font-display text-4xl md:text-5xl">
-            Experience &{" "}
-            <span className="text-gradient-accent">Tools.</span>
+            Experience & <span className="text-gradient-accent">Tools.</span>
           </h2>
         </div>
 
@@ -146,9 +174,7 @@ export default function Skills() {
             style={{ transitionDelay: inView ? "400ms" : "0ms" }}
           >
             <div className="rounded-xl border border-border p-6 sticky top-24 bg-secondary/40">
-              <h3 className="font-display text-lg mb-4 text-primary">
-                Design & Technology
-              </h3>
+              <h3 className="font-display text-lg mb-4 text-primary">Design & Technology</h3>
               <div className="flex flex-wrap gap-2">
                 {tools.map((tool) => (
                   <span
