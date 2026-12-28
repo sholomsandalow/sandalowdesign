@@ -4,7 +4,7 @@ export default function ShoppingModernization() {
   return (
     <CaseStudyLayout
       title="Walgreens Shopping Experience Modernization"
-      subtitle="Enhancing critical and underperforming pages to maximize clarity, efficiency, and conversion throughout the shopping flow."
+      subtitle="Led a redesign of the digital shopping experience, so customers could find, compare, and buy faster–driving double-digit YoY revenue growth and earning Walgreens a 2026 Baymard Institute UX Award for Top 1% UX performance."
       heroImage="/images/shopping-hero.png"
       role="Product Design Manager"
       team="3 Product Designers, 1 Copywriter"
@@ -96,7 +96,7 @@ export default function ShoppingModernization() {
         },
         {
           type: "text",
-          content: "Following release, key metrics—including conversion rate, basket size, and repeat purchase rate—showed sustained improvement, contributing to continued double-digit revenue growth over multiple years.",
+          content: "Following release, key metrics—including conversion rate, basket size, and repeat purchase rate—showed sustained improvement, contributing to continued double-digit revenue growth over multiple years. This work earned Walgreens a <strong>2026 Baymard Institute UX Award for Top 1% UX performance</strong>.",
         },
         {
           type: "image",
