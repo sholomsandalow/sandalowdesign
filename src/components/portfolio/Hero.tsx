@@ -18,7 +18,7 @@ const companyLogos = [
 export default function Hero() {
   return (
     <section aria-labelledby="hero-heading" className="relative overflow-hidden pt-28 md:pt-32">
-      <div className="relative z-10 mx-auto max-w-[600px] px-6">
+      <div className="relative z-10 mx-auto max-w-[1200px] px-6">
         <p
           className="mx-auto mb-8 max-w-4xl text-center text-[10px] font-medium uppercase leading-relaxed tracking-[0.22em] text-primary opacity-0 animate-fade-up sm:text-xs sm:tracking-[0.3em]"
           style={{ animationDelay: "0.1s", animationFillMode: "forwards" }}
@@ -26,7 +26,7 @@ export default function Hero() {
           Product Design Leader & UX Strategist
         </p>
 
-        <div className="mx-auto flex w-fit max-w-full flex-col items-center gap-8 md:flex-row md:items-start md:gap-[clamp(1.5rem,2.5vw,2.5rem)]">
+        <div className="mx-auto flex w-fit max-w-[600]] flex-col items-center gap-8 md:flex-row md:items-start md:gap-[clamp(1.5rem,2.5vw,2.5rem)]">
           <div
             className="w-[200px] shrink-0 opacity-0 animate-fade-in md:w-[clamp(180px,21vw,250px)]"
             style={{ animationDelay: "0.2s", animationFillMode: "forwards" }}
