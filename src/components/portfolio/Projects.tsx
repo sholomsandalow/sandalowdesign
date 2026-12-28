@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { ExternalLink } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import caseCheckout from "@/assets/case-checkout.png";
 import caseShopping from "@/assets/case-shopping.png";
@@ -136,7 +137,7 @@ export default function Projects() {
                   ))}
                 </div>
                 <span className="flex items-center gap-1.5 text-xs text-primary font-medium">
-                  <ExternalLink size={13} />
+                  <ArrowRight size={13} />
                   View Case Study
                 </span>
               </div>
