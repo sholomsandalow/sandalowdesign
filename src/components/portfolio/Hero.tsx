@@ -46,7 +46,7 @@ export default function Hero() {
             </h1>
 
             <p
-              className="mx-auto mt-0 max-w-[420px] text-[20px] leading-[1.5] tracking-[-0.01em] text-foreground opacity-0 animate-fade-up md:mx-0 md:mt-5 md:max-w-none"
+              className="mx-auto mt-[12px] max-w-[420px] text-[20px] leading-[1.5] tracking-[-0.01em] text-foreground opacity-0 animate-fade-up md:mx-0 md:max-w-none"
               style={{ animationDelay: "0.4s", animationFillMode: "forwards" }}
             >
               I translate complex problems into intuitive, beautiful experiences, from enterprise platforms to consumer
