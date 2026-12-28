@@ -31,19 +31,13 @@ export default function Hero() {
             className="w-[200px] shrink-0 opacity-0 animate-fade-in md:w-[clamp(180px,21vw,250px)]"
             style={{ animationDelay: "0.2s", animationFillMode: "forwards" }}
           >
-            <img
-              src={headshot.url}
-              alt="Sholom Sandalow"
-              width={260}
-              height={262}
-              className="h-auto w-full"
-            />
+            <img src={headshot.url} alt="Sholom Sandalow" width={260} height={262} className="h-auto w-full" />
           </div>
 
           <div className="text-center md:w-[clamp(270px,28vw,540px)] md:text-left">
             <h1
               id="hero-heading"
-              className="font-display text-[clamp(2.75rem,5vw,3rem)] leading-[1.07] tracking-[-0.055em] text-foreground opacity-0 animate-fade-up"
+              className="font-display text-[clamp(2.75rem,5vw,3rem)] leading-[1] tracking-[-0.055em] text-foreground opacity-0 animate-fade-up"
               style={{ animationDelay: "0.25s", animationFillMode: "forwards" }}
             >
               <span className="block font-normal">Hi, I’m</span>
