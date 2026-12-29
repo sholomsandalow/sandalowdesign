@@ -113,7 +113,7 @@ export default function ShoppingModernization() {
           type: "video",
           src: shoppingWalkthroughVideo.url,
           alt: "Adding an item to cart from the app's redesigned homepage",
-          className: "w-1/2 md:w-1/4 mx-auto",
+          className: "w-f md:w-1/2 mx-auto",
         },
         {
           type: "image",
