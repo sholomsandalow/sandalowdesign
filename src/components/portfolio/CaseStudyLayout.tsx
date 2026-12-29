@@ -1,9 +1,9 @@
-import { ArrowLeft, ChevronLeft, ChevronRight, X } from "lucide-react";
+import { ArrowLeft, ChevronLeft, ChevronRight, Pause, Play, RotateCcw, X } from "lucide-react";
 import { Link } from "react-router-dom";
-import { useEffect, useState, useCallback } from "react";
+import { useEffect, useRef, useState, useCallback } from "react";
 
 interface CaseStudySection {
-  type: "text" | "image" | "heading" | "subheading" | "caption" | "stats" | "image-grid" | "image-text" | "carousel" | "callout";
+  type: "text" | "image" | "heading" | "subheading" | "caption" | "stats" | "image-grid" | "image-text" | "carousel" | "callout" | "video";
   className?: string;
   anchorId?: string;
   content?: string;
@@ -157,6 +157,90 @@ function ImageGrid({ section }: { section: CaseStudySection }) {
         ))}
       </div>
     </>
+  );
+}
+
+
+function HoverVideo({ src, alt, className }: { src: string; alt: string; className?: string }) {
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const [isPlaying, setIsPlaying] = useState(false);
+
+  const play = () => {
+    const video = videoRef.current;
+    if (!video) return;
+    void video.play().catch(() => setIsPlaying(false));
+  };
+
+  const pause = () => videoRef.current?.pause();
+
+  const togglePlayback = () => {
+    const video = videoRef.current;
+    if (!video) return;
+    if (video.paused) {
+      play();
+    } else {
+      pause();
+    }
+  };
+
+  const replay = () => {
+    const video = videoRef.current;
+    if (!video) return;
+    video.currentTime = 0;
+    play();
+  };
+
+  return (
+    <figure className={`my-10 ${className || ''}`}>
+      <div
+        className="bg-accent p-4 md:p-6"
+        onPointerEnter={(event) => {
+          if (event.pointerType === "mouse" && window.matchMedia("(hover: hover)").matches) play();
+        }}
+        onPointerLeave={(event) => {
+          if (event.pointerType === "mouse" && window.matchMedia("(hover: hover)").matches) pause();
+        }}
+      >
+        <video
+          ref={videoRef}
+          className="w-full"
+          muted
+          playsInline
+          preload="metadata"
+          aria-label={alt}
+          onPlay={() => setIsPlaying(true)}
+          onPause={() => setIsPlaying(false)}
+          onEnded={() => setIsPlaying(false)}
+        >
+          <source src={src} type="video/mp4" />
+        </video>
+        <div className="mt-4 flex items-center justify-center gap-3">
+          <button
+            type="button"
+            onClick={replay}
+            className="inline-flex items-center gap-2 rounded-full border border-border bg-background px-4 py-2 text-sm font-medium text-foreground transition-colors hover:text-primary"
+            aria-label="Replay video"
+          >
+            <RotateCcw size={16} />
+            Replay
+          </button>
+          <button
+            type="button"
+            onClick={togglePlayback}
+            className="inline-flex items-center gap-2 rounded-full border border-border bg-background px-4 py-2 text-sm font-medium text-foreground transition-colors hover:text-primary"
+            aria-label={isPlaying ? "Pause video" : "Play video"}
+          >
+            {isPlaying ? <Pause size={16} /> : <Play size={16} />}
+            {isPlaying ? "Pause" : "Play"}
+          </button>
+        </div>
+      </div>
+      {alt && (
+        <figcaption className="text-xs text-muted-foreground mt-3 text-center italic">
+          {alt}
+        </figcaption>
+      )}
+    </figure>
   );
 }
 
@@ -354,6 +438,8 @@ export default function CaseStudyLayout({
                     </div>
                   </div>
                 );
+              case "video":
+                return <HoverVideo key={i} src={section.src || ''} alt={section.alt || ''} className={section.className} />;
               case "image-grid":
                 return <ImageGrid key={i} section={section} />;
               case "carousel":

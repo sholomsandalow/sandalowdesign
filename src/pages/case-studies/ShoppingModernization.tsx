@@ -1,4 +1,5 @@
 import CaseStudyLayout from "@/components/portfolio/CaseStudyLayout";
+import shoppingWalkthroughVideo from "@/assets/shopping-walkthrough.mp4.asset.json";
 
 export default function ShoppingModernization() {
   return (
@@ -99,8 +100,8 @@ export default function ShoppingModernization() {
           content: "Following release, key metrics—including conversion rate, basket size, and repeat purchase rate—showed sustained improvement, contributing to continued double-digit revenue growth over multiple years. This work earned Walgreens a <strong>2026 Baymard Institute UX Award for Top 1% UX performance</strong>.",
         },
         {
-          type: "image",
-          src: "/images/shopping-animated.gif",
+          type: "video",
+          src: shoppingWalkthroughVideo.url,
           alt: "Animated walkthrough of the redesigned shopping experience",
           className: "md:w-1/2 md:mx-auto",
         },
