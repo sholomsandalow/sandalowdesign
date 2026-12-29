@@ -18,7 +18,8 @@ export default function ShoppingModernization() {
         },
         {
           type: "text",
-          content: "Critical pages in the shopping flow — particularly Search Results and Product Details — were underperforming. Our customers struggled to find products, compare prices, and add to cart. Mobile, on-the-go customers found the experience especially difficult. This directly suppressed conversion rates, basket sizes, and average order values below industry standards, and reflected poorly on our brand.",
+          content:
+            "Critical pages in the shopping flow — particularly Search Results and Product Details — were underperforming. Our customers struggled to find products, compare prices, and add to cart. Mobile, on-the-go customers found the experience especially difficult. This directly suppressed conversion rates, basket sizes, and average order values below industry standards, and reflected poorly on our brand.",
         },
         {
           type: "image",
@@ -31,7 +32,8 @@ export default function ShoppingModernization() {
         },
         {
           type: "text",
-          content: "Our mission was to improve the daily lives of our customers through a more intuitive interface. Key objectives included improved product search and comparison across app and web platforms, enhanced pricing clarity and mobile usability to simplify the shopping journey, and boosted conversion rates, basket size, and repeat purchases.",
+          content:
+            "Our mission was to improve the daily lives of our customers through a more intuitive interface. Key objectives included improved product search and comparison across app and web platforms, enhanced pricing clarity and mobile usability to simplify the shopping journey, and boosted conversion rates, basket size, and repeat purchases.",
         },
         {
           type: "heading",
@@ -39,7 +41,8 @@ export default function ShoppingModernization() {
         },
         {
           type: "text",
-          content: "I led collaborative sessions with business, product, and engineering teams, directing competitive analysis, user surveys, and analytics reviews. I oversaw the design, prototyping, testing, and delivery of production-ready mocks, while also contributing to design system extensions and supporting engineering implementation.",
+          content:
+            "I led collaborative sessions with business, product, and engineering teams, directing competitive analysis, user surveys, and analytics reviews. I oversaw the design, prototyping, testing, and delivery of production-ready mocks, while also contributing to design system extensions and supporting engineering implementation.",
         },
         {
           type: "heading",
@@ -47,11 +50,13 @@ export default function ShoppingModernization() {
         },
         {
           type: "text",
-          content: "We conducted a series of brainstorming sessions with stakeholders in Product Management, Merchandising, Marketing, Engineering, Fulfillment, Operations, and SEO using the Google Design Sprint methodology, which prioritizes rapid ideation and speed to market.",
+          content:
+            "We conducted a series of brainstorming sessions with stakeholders in Product Management, Merchandising, Marketing, Engineering, Fulfillment, Operations, and SEO using the Google Design Sprint methodology, which prioritizes rapid ideation and speed to market.",
         },
         {
           type: "text",
-          content: "In one week, my team and I gathered feedback and ideas from all stakeholders, conducted a rapid but thorough competitive analysis and used a combination of qualitative input from user surveys and quantitative data from Adobe Analytics to identify why those two pages were under-performing, and what could be done to resolve the issues.",
+          content:
+            "In one week, my team and I gathered feedback and ideas from all stakeholders, conducted a rapid but thorough competitive analysis and used a combination of qualitative input from user surveys and quantitative data from Adobe Analytics to identify why those two pages were under-performing, and what could be done to resolve the issues.",
         },
         {
           type: "image",
@@ -64,7 +69,8 @@ export default function ShoppingModernization() {
         },
         {
           type: "text",
-          content: "We hypothesized that underperformance—especially on mobile—stemmed from excessive scrolling, redundant clutter, and small product images that obscured recognizable packaging. Key actions like Add to Cart and Clip Coupon were non-intuitive or hidden, while sales and promotions lacked visibility. Navigation and filters required too many steps to access, while misaligned pricing made comparison difficult, causing us to miss opportunities to surface relevant recommendations.",
+          content:
+            "We hypothesized that underperformance—especially on mobile—stemmed from excessive scrolling, redundant clutter, and small product images that obscured recognizable packaging. Key actions like Add to Cart and Clip Coupon were non-intuitive or hidden, while sales and promotions lacked visibility. Navigation and filters required too many steps to access, while misaligned pricing made comparison difficult, causing us to miss opportunities to surface relevant recommendations.",
         },
         {
           type: "heading",
@@ -72,7 +78,8 @@ export default function ShoppingModernization() {
         },
         {
           type: "text",
-          content: "After securing stakeholder buy-in on initial concepts, we developed clickable prototypes for iterative usability testing via D-scout. These sessions validated that the designs significantly improved discovery speed, price comparison, and promotion visibility.",
+          content:
+            "After securing stakeholder buy-in on initial concepts, we developed clickable prototypes for iterative usability testing via D-scout. These sessions validated that the designs significantly improved discovery speed, price comparison, and promotion visibility.",
         },
         {
           type: "image",
@@ -85,11 +92,13 @@ export default function ShoppingModernization() {
         },
         {
           type: "text",
-          content: "I led the creation of production-ready designs and new design system components in Figma, facilitating engineering handoff to ensure seamless implementation.",
+          content:
+            "I led the creation of production-ready designs and new design system components in Figma, facilitating engineering handoff to ensure seamless implementation.",
         },
         {
           type: "text",
-          content: "The redesigned PLP and PDP optimize mobile-first conversion through faster decision-making. The PLP utilizes a high-density grid, larger imagery, and streamlined filtering for efficient comparison, while the PDP features a tighter hierarchy with promotions and primary actions positioned above the fold. Integrated product recommendations across both pages support increased basket sizes and savings-driven purchasing.",
+          content:
+            "The redesigned PLP and PDP optimize mobile-first conversion through faster decision-making. The PLP utilizes a high-density grid, larger imagery, and streamlined filtering for efficient comparison, while the PDP features a tighter hierarchy with promotions and primary actions positioned above the fold. Integrated product recommendations across both pages support increased basket sizes and savings-driven purchasing.",
         },
         {
           type: "heading",
@@ -97,12 +106,13 @@ export default function ShoppingModernization() {
         },
         {
           type: "text",
-          content: "Following release, key metrics—including conversion rate, basket size, and repeat purchase rate—showed sustained improvement, contributing to continued double-digit revenue growth over multiple years. This work earned Walgreens a <strong>2026 Baymard Institute UX Award for Top 1% UX performance</strong>.",
+          content:
+            "Following release, key metrics—including conversion rate, basket size, and repeat purchase rate—showed sustained improvement, contributing to continued double-digit revenue growth over multiple years. This work earned Walgreens a <strong>2026 Baymard Institute UX Award for Top 1% UX performance</strong>.",
         },
         {
           type: "video",
           src: shoppingWalkthroughVideo.url,
-          alt: "Animated walkthrough of the redesigned shopping experience",
+          alt: "Adding an item to cart from the app's redesigned homepage",
           className: "w-1/2 md:w-1/4 mx-auto",
         },
         {
@@ -136,7 +146,8 @@ export default function ShoppingModernization() {
         },
         {
           type: "text",
-          content: "To guarantee a smooth, accurate build, we provided the engineering team with detailed design specifications, annotations, and reusable component libraries.",
+          content:
+            "To guarantee a smooth, accurate build, we provided the engineering team with detailed design specifications, annotations, and reusable component libraries.",
         },
         {
           type: "image",
