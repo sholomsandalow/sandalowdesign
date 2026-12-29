@@ -165,11 +165,15 @@ function HoverVideo({ src, alt, className }: { src: string; alt: string; classNa
   const videoRef = useRef<HTMLVideoElement>(null);
   const [isPlaying, setIsPlaying] = useState(false);
 
-  const play = () => {
+  const play = useCallback(() => {
     const video = videoRef.current;
     if (!video) return;
     void video.play().catch(() => setIsPlaying(false));
-  };
+  }, []);
+
+  useEffect(() => {
+    play();
+  }, [play]);
 
   const pause = () => videoRef.current?.pause();
 
@@ -192,18 +196,11 @@ function HoverVideo({ src, alt, className }: { src: string; alt: string; classNa
 
   return (
     <figure className={`my-10 ${className || ''}`}>
-      <div
-        className="bg-accent p-4 md:p-6"
-        onPointerEnter={(event) => {
-          if (event.pointerType === "mouse" && window.matchMedia("(hover: hover)").matches) play();
-        }}
-        onPointerLeave={(event) => {
-          if (event.pointerType === "mouse" && window.matchMedia("(hover: hover)").matches) pause();
-        }}
-      >
+      <div className="group relative rounded-[8px] bg-accent p-4 md:p-6">
         <video
           ref={videoRef}
-          className="w-full"
+          className="w-full rounded-[8px]"
+          autoPlay
           muted
           playsInline
           preload="metadata"
@@ -214,24 +211,22 @@ function HoverVideo({ src, alt, className }: { src: string; alt: string; classNa
         >
           <source src={src} type="video/mp4" />
         </video>
-        <div className="mt-4 flex items-center justify-center gap-3">
+        <div className="absolute right-4 top-4 flex gap-2 opacity-0 transition-opacity group-hover:opacity-100 md:right-6 md:top-6">
           <button
             type="button"
             onClick={replay}
-            className="inline-flex items-center gap-2 rounded-full border border-border bg-background px-4 py-2 text-sm font-medium text-foreground transition-colors hover:text-primary"
+            className="rounded-full bg-background/90 p-2 text-foreground shadow-sm transition-colors hover:text-primary"
             aria-label="Replay video"
           >
             <RotateCcw size={16} />
-            Replay
           </button>
           <button
             type="button"
             onClick={togglePlayback}
-            className="inline-flex items-center gap-2 rounded-full border border-border bg-background px-4 py-2 text-sm font-medium text-foreground transition-colors hover:text-primary"
+            className="rounded-full bg-background/90 p-2 text-foreground shadow-sm transition-colors hover:text-primary"
             aria-label={isPlaying ? "Pause video" : "Play video"}
           >
             {isPlaying ? <Pause size={16} /> : <Play size={16} />}
-            {isPlaying ? "Pause" : "Play"}
           </button>
         </div>
       </div>

@@ -103,7 +103,7 @@ export default function ShoppingModernization() {
           type: "video",
           src: shoppingWalkthroughVideo.url,
           alt: "Animated walkthrough of the redesigned shopping experience",
-          className: "md:w-1/2 md:mx-auto",
+          className: "w-1/2 md:w-1/4 mx-auto",
         },
         {
           type: "image",
